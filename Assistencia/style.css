@@ -1,0 +1,361 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#222;
+    transition:.3s;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#1f2937;
+    color:#fff;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo i{
+    font-size:35px;
+    color:#38bdf8;
+}
+
+.logo h1{
+    font-size:30px;
+}
+
+#darkMode{
+    border:none;
+    background:#38bdf8;
+    color:#fff;
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#darkMode:hover{
+    transform:rotate(20deg);
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h2{
+    font-size:38px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    color:#666;
+    margin-bottom:30px;
+}
+
+.search-box{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.search-box input{
+    width:600px;
+    max-width:90%;
+    padding:15px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+.search-box button{
+    padding:15px 25px;
+    border:none;
+    background:#2563eb;
+    color:#fff;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.search-box button:hover{
+    background:#1d4ed8;
+}
+
+/* ===========================
+   SUGESTÕES
+=========================== */
+
+#suggestions{
+    width:600px;
+    max-width:90%;
+    margin:10px auto;
+    text-align:left;
+}
+
+.suggestion{
+    background:#fff;
+    padding:12px;
+    border-radius:8px;
+    margin-top:5px;
+    cursor:pointer;
+    border:1px solid #ddd;
+}
+
+.suggestion:hover{
+    background:#2563eb;
+    color:#fff;
+}
+
+/* ===========================
+   MAIN
+=========================== */
+
+main{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    margin:50px 0;
+}
+
+section h2{
+    margin-bottom:20px;
+}
+
+/* ===========================
+   GRID
+=========================== */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.category{
+    text-align:center;
+    cursor:pointer;
+}
+
+.category i{
+    font-size:45px;
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.category h3{
+    font-size:20px;
+}
+
+/* ===========================
+   PROBLEMAS
+=========================== */
+
+.problem{
+    border:none;
+    background:#fff;
+    padding:18px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.problem:hover{
+    background:#2563eb;
+    color:#fff;
+}
+
+/* ===========================
+   RESULTADO
+=========================== */
+
+#resultCard h2{
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+#resultCard h3{
+    margin-top:20px;
+    margin-bottom:10px;
+}
+
+#resultCard ul,
+#resultCard ol{
+    margin-left:20px;
+}
+
+#resultCard li{
+    margin:8px 0;
+}
+
+/* ===========================
+   DIAGNÓSTICO
+=========================== */
+
+.question{
+    background:#fff;
+    padding:15px;
+    border-radius:10px;
+    margin:10px 0;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+}
+
+.question input{
+    margin-right:10px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#1f2937;
+    color:#fff;
+    margin-top:60px;
+}
+
+/* ===========================
+   DARK MODE
+=========================== */
+
+body.dark{
+    background:#0f172a;
+    color:#fff;
+}
+
+body.dark header{
+    background:#020617;
+}
+
+body.dark footer{
+    background:#020617;
+}
+
+body.dark .card,
+body.dark .problem,
+body.dark .question,
+body.dark .suggestion{
+    background:#1e293b;
+    color:#fff;
+}
+
+body.dark input{
+    background:#1e293b;
+    color:#fff;
+    border:1px solid #334155;
+}
+
+body.dark .search-box button{
+    background:#0ea5e9;
+}
+
+body.dark .category i{
+    color:#38bdf8;
+}
+
+body.dark .hero p{
+    color:#cbd5e1;
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#2563eb;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+    background:#ddd;
+}
+
+/* ===========================
+   RESPONSIVO
+=========================== */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    gap:20px;
+}
+
+.hero h2{
+    font-size:28px;
+}
+
+.logo h1{
+    font-size:24px;
+}
+
+.search-box{
+    flex-direction:column;
+}
+
+.search-box input{
+    width:100%;
+}
+
+.search-box button{
+    width:100%;
+}
+
+.grid{
+    grid-template-columns:1fr;
+}
+
+}
