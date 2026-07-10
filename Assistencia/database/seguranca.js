@@ -5,245 +5,228 @@
 const seguranca = [
 
 {
-    titulo:"Computador com vírus",
 
-    palavras:[
-        "virus",
-        "vírus",
-        "infectado",
-        "malware",
-        "trojan"
-    ],
+titulo:"Computador infectado por vírus",
 
-    causas:[
-        "Download de arquivos maliciosos",
-        "Sites suspeitos",
-        "Antivírus desatualizado",
-        "Uso de pendrive infectado"
-    ],
+categoria:"seguranca",
 
-    solucoes:[
-        "Execute uma verificação completa com antivírus.",
-        "Remova programas desconhecidos.",
-        "Atualize o sistema operacional.",
-        "Evite abrir arquivos suspeitos."
-    ],
+palavras:[
 
-    dificuldade:"⭐⭐☆☆☆",
+    "vírus",
+    "infectado",
+    "malware",
+    "computador com vírus",
+    "ameaça",
+    "trojan"
 
-    perguntas:[
-        "O computador ficou lento após instalar algum programa?",
-        "Aparecem mensagens ou propagandas estranhas?",
-        "O antivírus detectou alguma ameaça?"
-    ]
+],
 
-},
+causas:[
 
+    "O computador pode ter sido infectado após o download de programas de sites desconhecidos, abertura de anexos suspeitos enviados por e-mail ou acesso a páginas maliciosas. Muitos vírus trabalham silenciosamente, alterando o funcionamento do sistema sem que o usuário perceba.",
 
-{
-    titulo:"Computador exibindo muitos anúncios",
+    "Em alguns casos o antivírus está desativado, desatualizado ou simplesmente não consegue identificar ameaças mais recentes.",
 
-    palavras:[
-        "anuncios",
-        "propaganda",
-        "popup",
-        "pop-up",
-        "propagandas"
-    ],
+    "Dispositivos USB infectados também podem transmitir vírus automaticamente para o computador."
 
-    causas:[
-        "Adware instalado",
-        "Extensões maliciosas no navegador",
-        "Programas instalados junto com outros softwares"
-    ],
+],
 
-    solucoes:[
-        "Remova extensões desconhecidas do navegador.",
-        "Desinstale programas suspeitos.",
-        "Execute uma limpeza contra malware.",
-        "Redefina as configurações do navegador."
-    ],
+solucoes:[
 
-    dificuldade:"⭐⭐☆☆☆",
+    "Atualize o antivírus instalado e execute uma verificação completa em todos os discos do computador.",
 
-    perguntas:[
-        "Os anúncios aparecem mesmo sem abrir navegador?",
-        "Foi instalado algum programa recentemente?",
-        "O problema acontece em todos os navegadores?"
-    ]
+    "Remova todos os arquivos identificados como ameaça e reinicie o sistema.",
+
+    "Caso a infecção continue, utilize uma ferramenta especializada em remoção de malware.",
+
+    "Altere senhas importantes, principalmente de e-mail, bancos e redes sociais, caso exista suspeita de roubo de informações.",
+
+    "Evite instalar programas de fontes desconhecidas e mantenha o Windows sempre atualizado."
+
+],
+
+dificuldade:"⭐⭐⭐☆☆"
 
 },
 
-
 {
-    titulo:"Antivírus não funciona",
 
-    palavras:[
-        "antivirus",
-        "proteção desligada",
-        "windows defender",
-        "segurança desativada"
-    ],
+titulo:"Computador muito lento devido a malware",
 
-    causas:[
-        "Outro antivírus causando conflito",
-        "Serviço de segurança parado",
-        "Sistema desatualizado",
-        "Configuração incorreta"
-    ],
+categoria:"seguranca",
 
-    solucoes:[
-        "Remova antivírus antigos.",
-        "Reative a proteção do Windows.",
-        "Atualize o sistema.",
-        "Reinstale o antivírus."
-    ],
+palavras:[
 
-    dificuldade:"⭐⭐⭐☆☆",
+    "computador lento",
+    "malware",
+    "travando",
+    "processador alto",
+    "uso de cpu"
 
-    perguntas:[
-        "Qual antivírus está instalado?",
-        "A proteção foi desativada sozinha?",
-        "O Windows mostra algum aviso de segurança?"
-    ]
+],
+
+causas:[
+
+    "Alguns programas maliciosos utilizam grande parte do processador, memória e disco para executar atividades escondidas, deixando o computador extremamente lento.",
+
+    "Mineradores de criptomoedas e spywares são exemplos de ameaças que continuam funcionando em segundo plano mesmo quando nenhum programa está aberto.",
+
+    "Inicializações automáticas criadas pelo malware também aumentam significativamente o tempo de carregamento do sistema."
+
+],
+
+solucoes:[
+
+    "Verifique no Gerenciador de Tarefas se existe algum processo consumindo recursos de forma anormal.",
+
+    "Execute uma verificação completa utilizando um antivírus atualizado.",
+
+    "Remova programas desconhecidos instalados recentemente.",
+
+    "Desative programas suspeitos que iniciam automaticamente junto com o Windows.",
+
+    "Caso o problema continue, considere realizar uma reinstalação limpa do sistema."
+
+],
+
+dificuldade:"⭐⭐⭐☆☆"
 
 },
 
-
 {
-    titulo:"Conta ou senha comprometida",
 
-    palavras:[
-        "senha roubada",
-        "conta invadida",
-        "hackeado",
-        "login estranho"
-    ],
+titulo:"Possível ataque de ransomware",
 
-    causas:[
-        "Senha fraca",
-        "Phishing",
-        "Vazamento de dados",
-        "Uso da mesma senha em vários serviços"
-    ],
+categoria:"seguranca",
 
-    solucoes:[
-        "Troque a senha imediatamente.",
-        "Ative autenticação em dois fatores.",
-        "Verifique dispositivos conectados.",
-        "Remova acessos desconhecidos."
-    ],
+palavras:[
 
-    dificuldade:"⭐⭐⭐☆☆",
+    "arquivos criptografados",
+    "ransomware",
+    "resgate",
+    "arquivos bloqueados",
+    "arquivos sumiram"
 
-    perguntas:[
-        "Recebeu alerta de login desconhecido?",
-        "A senha foi utilizada em outros sites?",
-        "Existe autenticação em dois fatores?"
-    ]
+],
+
+causas:[
+
+    "Ransomwares criptografam documentos, fotos e outros arquivos pessoais, impedindo seu acesso e exigindo pagamento para liberar os dados.",
+
+    "Esse tipo de ataque normalmente ocorre após abrir anexos maliciosos, executar programas piratas ou acessar sites comprometidos.",
+
+    "Em muitos casos o usuário só percebe o problema quando todos os arquivos já foram bloqueados."
+
+],
+
+solucoes:[
+
+    "Desconecte imediatamente o computador da internet para impedir que a ameaça continue se espalhando.",
+
+    "Não realize o pagamento solicitado pelos criminosos, pois isso não garante a recuperação dos arquivos.",
+
+    "Verifique se existe backup recente dos dados.",
+
+    "Utilize ferramentas de remoção de ransomware e faça uma análise completa do sistema.",
+
+    "Caso não exista backup, procure assistência especializada antes de tentar qualquer recuperação."
+
+],
+
+dificuldade:"⭐⭐⭐⭐⭐"
 
 },
 
-
 {
-    titulo:"Computador lento por malware",
 
-    palavras:[
-        "computador lento virus",
-        "processador alto",
-        "uso 100%",
-        "computador pesado"
-    ],
+titulo:"Antivírus desativado ou desatualizado",
 
-    causas:[
-        "Processos maliciosos em segundo plano",
-        "Minerador de criptomoeda",
-        "Programas iniciando automaticamente"
-    ],
+categoria:"seguranca",
 
-    solucoes:[
-        "Verifique processos no Gerenciador de Tarefas.",
-        "Faça uma análise completa do sistema.",
-        "Desative programas suspeitos da inicialização.",
-        "Remova softwares desconhecidos."
-    ],
+palavras:[
 
-    dificuldade:"⭐⭐⭐☆☆",
+    "antivirus",
+    "proteção",
+    "windows defender",
+    "segurança",
+    "proteção desativada"
 
-    perguntas:[
-        "O uso do processador fica em 100%?",
-        "Existe algum programa desconhecido aberto?",
-        "O problema começou recentemente?"
-    ]
+],
+
+causas:[
+
+    "Sem proteção ativa, o computador fica muito mais vulnerável a vírus, ransomware, spyware e outras ameaças digitais.",
+
+    "Alguns malwares conseguem desativar o antivírus automaticamente para evitar sua própria detecção.",
+
+    "Também é comum o usuário desativar a proteção temporariamente e esquecer de reativá-la."
+
+],
+
+solucoes:[
+
+    "Verifique se o antivírus está funcionando corretamente e atualizado.",
+
+    "Ative novamente a proteção em tempo real.",
+
+    "Atualize a base de assinaturas para reconhecer as ameaças mais recentes.",
+
+    "Execute uma verificação completa após reativar a proteção.",
+
+    "Evite utilizar mais de um antivírus ao mesmo tempo, pois isso pode causar conflitos."
+
+],
+
+dificuldade:"⭐⭐☆☆☆"
 
 },
 
-
 {
-    titulo:"Arquivos bloqueados por ransomware",
 
-    palavras:[
-        "ransomware",
-        "arquivos bloqueados",
-        "arquivos criptografados",
-        "não abre arquivos"
-    ],
+titulo:"Suspeita de roubo de contas ou senhas",
 
-    causas:[
-        "Infecção por ransomware",
-        "Arquivo malicioso executado",
-        "Falha de segurança"
-    ],
+categoria:"seguranca",
 
-    solucoes:[
-        "Desconecte o computador da internet.",
-        "Não execute arquivos suspeitos.",
-        "Faça análise de segurança.",
-        "Recupere arquivos através de backup."
-    ],
+palavras:[
 
-    dificuldade:"⭐⭐⭐⭐☆",
+    "senha roubada",
+    "conta invadida",
+    "hackearam",
+    "phishing",
+    "roubo de dados"
 
-    perguntas:[
-        "Os arquivos mudaram de nome ou extensão?",
-        "Apareceu alguma mensagem pedindo pagamento?",
-        "Existe backup dos arquivos?"
-    ]
+],
 
-},
+causas:[
 
+    "Golpes de phishing utilizam páginas falsas extremamente parecidas com sites oficiais para enganar usuários e capturar senhas.",
 
-{
-    titulo:"Navegador foi alterado ou redireciona páginas",
+    "Também é possível que programas espiões (keyloggers) registrem tudo o que é digitado no teclado, incluindo informações bancárias e credenciais de acesso.",
 
-    palavras:[
-        "navegador estranho",
-        "site abrindo sozinho",
-        "redireciona",
-        "pagina diferente"
-    ],
+    "O uso da mesma senha em vários serviços aumenta significativamente o risco caso apenas uma delas seja descoberta."
 
-    causas:[
-        "Extensão maliciosa",
-        "Sequestro do navegador",
-        "Programa indesejado instalado"
-    ],
+],
 
-    solucoes:[
-        "Remova extensões desconhecidas.",
-        "Redefina as configurações do navegador.",
-        "Faça limpeza contra malware.",
-        "Verifique programas instalados."
-    ],
+solucoes:[
 
-    dificuldade:"⭐⭐☆☆☆",
+    "Altere imediatamente todas as senhas importantes utilizando outro dispositivo considerado seguro.",
 
-    perguntas:[
-        "Qual navegador apresenta o problema?",
-        "Foi instalada alguma extensão recentemente?",
-        "O problema acontece em outros navegadores?"
-    ]
+    "Ative a autenticação em dois fatores (2FA) sempre que possível.",
+
+    "Verifique se existem logins desconhecidos nas contas utilizadas.",
+
+    "Execute uma verificação completa contra vírus e programas espiões.",
+
+    "Nunca informe senhas em páginas recebidas por mensagens ou e-mails sem verificar a autenticidade do endereço."
+
+],
+
+dificuldade:"⭐⭐⭐⭐☆"
 
 }
 
 ];
+
+// ======================================================
+// FIM DATABASE SEGURANÇA
+// ======================================================

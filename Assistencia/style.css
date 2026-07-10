@@ -256,12 +256,36 @@ section h2{
 =========================== */
 
 footer{
-    text-align:center;
-    padding:30px;
-    background:#1f2937;
-    color:#fff;
-    margin-top:60px;
+    text-align: center;
+    padding: 30px;
+    background: #1f2937;
+    color: #fff;
+    margin-top: 60px;
 }
+
+footer a{
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color .3s ease;
+}
+
+footer a:hover{
+    color: #60a5fa;
+    text-decoration: underline;
+}
+
+footer small{
+    display: block;
+    margin-top: 8px;
+    color: #cbd5e1;
+}
+
+footer strong{
+    color: #ffffff;
+}
+
+
 
 /* ===========================
    DARK MODE
