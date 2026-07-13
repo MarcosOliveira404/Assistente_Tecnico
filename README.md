@@ -1,5 +1,6 @@
 # Assistente_Tecnico
-Sistema web para diagnóstico de computadores, desenvolvido em HTML, CSS e JavaScript. Permite pesquisar problemas, navegar por categorias e visualizar possíveis causas e soluções com base em uma base de conhecimento organizada por módulos.
+
+Assistente Técnico é uma aplicação desenvolvida para auxiliar profissionais de manutenção e suporte em computadores. Construída com **HTML, CSS e JavaScript**, possui uma **versão desktop portátil desenvolvida com Electron**, permitindo o uso sem navegador. O sistema disponibiliza uma base de conhecimento estruturada por categorias, com pesquisa por palavras-chave, diagnóstico de problemas, possíveis causas, soluções recomendadas e interface simples para agilizar o atendimento técnico.
 
 
 
