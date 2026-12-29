@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Diagnóstico técnico de computadores: identifique problemas de hardware, Windows, internet, drivers e muito mais.">
+
+    <title>Diagnósticos | TechAssist</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ==================================================
+         HEADER
+    ================================================== -->
+    <header class="site-header">
+
+        <a href="../index.html" class="logo">
+            <img
+                src="../assets/logo.png"
+                alt="Ilha Tech"
+                class="logo-img"
+            >
+
+            <div class="logo-text">
+                <h1>Ilha Tech</h1>
+                <span>Tecnologia, informação e suporte</span>
+            </div>
+        </a>
+
+        <nav id="mainNav" class="main-nav">
+
+            <a href="../index.html" class="nav-link">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <div class="nav-dropdown">
+
+                <button class="nav-link dropdown-toggle" type="button">
+                    <i class="fa-solid fa-globe"></i>
+                    Sites
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="dropdown-menu">
+                    <span class="dropdown-item">Em breve</span>
+                </div>
+
+            </div>
+
+            <a href="../index.html#downloads" class="nav-link">
+                <i class="fa-solid fa-download"></i>
+                Downloads
+            </a>
+
+            <a href="diagnostico.html" class="nav-link active">
+                <i class="fa-solid fa-stethoscope"></i>
+                Diagnósticos
+            </a>
+
+        </nav>
+
+        <div class="header-actions">
+            <button id="darkMode" type="button" aria-label="Alternar tema">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <button
+                id="menuToggle"
+                class="menu-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-controls="mainNav"
+                aria-expanded="false"
+            >
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+    </header>
+
+    <div class="nav-backdrop" id="navBackdrop" hidden></div>
+
+<!-- ==================================================
+         CONTEÚDO PRINCIPAL
+    ================================================== -->
+    <main class="diagnostic-main">
+
+        <!-- HERO -->
+        <section class="diagnostic-hero">
+
+            <div class="section-tag">
+                SUPORTE TÉCNICO
+            </div>
+
+            <h1>Central de Diagnóstico</h1>
+
+            <p>
+                Tire suas dúvidas, identifique possíveis causas e siga orientações
+                práticas para resolver falhas no seu equipamento. Se persistir a
+                dúvida ou o problema continuar, um técnico deverá ser consultado.
+            </p>
+
+            <div class="cta-block cta-block--center">
+                <p class="cta-block__lead">
+                    Não quer perder tempo testando às cegas? Fale direto com a equipe
+                    da <strong>Ilha Tech</strong> e receba atendimento rápido.
+                </p>
+
+                <a
+                    class="whatsapp-cta-btn"
+                    href="https://wa.me/5512999999999?text=Ol%C3%A1%2C%20vim%20pela%20Central%20de%20Diagn%C3%B3stico%20da%20Ilha%20Tech%20e%20preciso%20de%20ajuda%20t%C3%A9cnica."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Falar com um técnico da Ilha Tech no WhatsApp"
+                >
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                    <span>Chamar técnico no WhatsApp</span>
+                </a>
+            </div>
+
+        </section>
+
+
+
+
+        <!-- ==================================================
+             PESQUISA
+        ================================================== -->
+        <section class="diagnostic-search-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">
+                        PESQUISA INTELIGENTE
+                    </span>
+
+                    <h2>Qual problema você está enfrentando?</h2>
+
+                    <p>
+                        Digite o problema ou utilize uma palavra-chave.
+                    </p>
+                </div>
+            </div>
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Ex: computador lento, tela azul, sem internet..."
+                    autocomplete="off"
+                    aria-label="Pesquisar problemas técnicos"
+                >
+
+                <button id="searchButton" type="button">
+                    Pesquisar
+                </button>
+
+                <div id="suggestions"></div>
+
+            </div>
+
+        </section>
+
+        <!-- ==================================================
+             CATEGORIAS
+        ================================================== -->
+        <section class="diagnostic-categories-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">
+                        CATEGORIAS
+                    </span>
+
+                    <h2>Escolha uma área</h2>
+
+                    <p>
+                        Selecione uma categoria para visualizar
+                        os problemas disponíveis.
+                    </p>
+                </div>
+            </div>
+
+            <div class="categories-grid">
+
+                <button class="category" data-category="hardware" type="button">
+                    <i class="fa-solid fa-microchip"></i>
+                    <span>Hardware</span>
+                    <small>Componentes e desempenho</small>
+                </button>
+
+                <button class="category" data-category="windows" type="button">
+                    <i class="fa-brands fa-windows"></i>
+                    <span>Windows</span>
+                    <small>Sistema operacional</small>
+                </button>
+
+                <button class="category" data-category="internet" type="button">
+                    <i class="fa-solid fa-wifi"></i>
+                    <span>Internet</span>
+                    <small>Rede e conectividade</small>
+                </button>
+
+                <button class="category" data-category="drivers" type="button">
+                    <i class="fa-solid fa-gears"></i>
+                    <span>Drivers</span>
+                    <small>Controladores e dispositivos</small>
+                </button>
+
+                <button class="category" data-category="bios" type="button">
+                    <i class="fa-solid fa-memory"></i>
+                    <span>BIOS</span>
+                    <small>Inicialização e firmware</small>
+                </button>
+
+                <button class="category" data-category="software" type="button">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Software</span>
+                    <small>Programas e aplicações</small>
+                </button>
+
+                <button class="category" data-category="seguranca" type="button">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>Segurança</span>
+                    <small>Vírus e proteção</small>
+                </button>
+
+                <button class="category" data-category="impressoras" type="button">
+                    <i class="fa-solid fa-print"></i>
+                    <span>Impressoras</span>
+                    <small>Impressão e configuração</small>
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- ==================================================
+             ÁREA DE DIAGNÓSTICOS
+        ================================================== -->
+        <section class="diagnostic-results-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-tag">
+                        ANÁLISE TÉCNICA
+                    </span>
+
+                    <h2>Central de resultados</h2>
+
+                    <p>
+                        Consulte os problemas e visualize
+                        as orientações para cada diagnóstico.
+                    </p>
+                </div>
+            </div>
+
+            <div class="diagnostic-layout">
+
+                <!-- LISTA DE PROBLEMAS -->
+                <aside class="problem-panel">
+
+                    <div class="panel-heading">
+                        <i class="fa-solid fa-list"></i>
+                        <h3>Problemas encontrados</h3>
+                    </div>
+
+                    <div id="problemList">
+                        <div class="empty">
+                            <i class="fa-solid fa-computer"></i>
+                            <p>
+                                Escolha uma categoria para
+                                visualizar os problemas.
+                            </p>
+                        </div>
+                    </div>
+
+                </aside>
+
+                <!-- DETALHES DO DIAGNÓSTICO -->
+                <article class="result-panel">
+
+                    <div class="panel-heading">
+                        <i class="fa-solid fa-stethoscope"></i>
+                        <h3>Diagnóstico técnico</h3>
+                    </div>
+
+                    <div id="resultCard">
+                        <div class="empty">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <p>
+                                Pesquise um problema ou selecione
+                                um item da lista para visualizar
+                                o diagnóstico completo.
+                            </p>
+                        </div>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ==================================================
+         FOOTER
+    ================================================== -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <div class="logo">
+                    <img
+                        src="../assets/logo.png"
+                        alt="Ilha Tech"
+                        class="logo-img"
+                    >
+
+                    <div class="logo-text">
+                        <h2>Ilha Tech</h2>
+                        <span>Tecnologia e suporte</span>
+                    </div>
+                </div>
+
+                <p>
+                    Informação, diagnóstico e suporte para
+                    computadores e notebooks.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Navegação</h3>
+
+                <a href="../index.html">Home</a>
+                <a href="../index.html#noticias">Notícias</a>
+                <a href="../index.html#downloads">Downloads</a>
+                <a href="diagnostico.html">Diagnósticos</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Institucional</h3>
+                <button type="button" id="openAboutModal" class="footer-link-button">
+                    Sobre nós
+                </button>
+
+                <a
+                    href="https://github.com/MarcosOliveira404"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <i class="fa-brands fa-github"></i>
+                    GitHub
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 TechAssist. Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- POPUP SOBRE NÓS -->
+    <div class="about-modal" id="aboutModal" aria-hidden="true">
+
+        <div class="about-modal-overlay" data-close-about></div>
+
+        <div
+            class="about-modal-content"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="aboutModalTitle"
+        >
+
+            <button
+                class="about-modal-close"
+                type="button"
+                aria-label="Fechar janela Sobre nós"
+                data-close-about
+            >
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <img
+                src="../assets/arteLogo.jpeg"
+                alt="Bancada de hardware e suporte técnico do TechAssist"
+                loading="lazy"
+            >
+
+            <div class="about-modal-body">
+
+                <span class="section-tag">INSTITUCIONAL</span>
+                <h2 id="aboutModalTitle">Sobre o TechAssist</h2>
+
+                <h3>O que é</h3>
+                <p>
+                    O TechAssist é um portal informativo e prático dedicado a
+                    tecnologia, manutenção de computadores e suporte técnico.
+                </p>
+
+                <h3>O que faz</h3>
+                <p>
+                    Reúne notícias relevantes, atalhos para drivers, ISOs e
+                    programas essenciais, além de uma central de diagnósticos
+                    para orientar na resolução de falhas.
+                </p>
+
+                <h3>Nosso objetivo</h3>
+                <p>
+                    Facilitar o acesso a soluções seguras e organizadas,
+                    reduzindo perda de tempo com fontes duvidosas e ajudando
+                    tanto usuários domésticos quanto técnicos.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ==================================================
+         BANCO DE PROBLEMAS (FONTE ÚNICA EM DATABASE/)
+    ================================================== -->
+    <script src="../database/hardware.js"></script>
+    <script src="../database/windows.js"></script>
+    <script src="../database/internet.js"></script>
+    <script src="../database/drivers.js"></script>
+    <script src="../database/bios.js"></script>
+    <script src="../database/software.js"></script>
+    <script src="../database/seguranca.js"></script>
+    <script src="../database/impressoras.js"></script>
+
+    <!-- SISTEMA PRINCIPAL -->
+    <script src="../script.js"></script>
+
+</body>
+</html>

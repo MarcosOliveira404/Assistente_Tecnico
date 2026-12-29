@@ -3,354 +3,153 @@
 // ======================================================
 
 const impressoras = [
-
-{
-
-titulo:"Impressora não imprime",
-
-categoria:"impressoras",
-
-palavras:[
-
-    "não imprime",
-    "impressora não imprime",
-    "documento parado",
-    "fila de impressão",
-    "impressão travada",
-    "não sai papel",
-    "erro impressão",
-    "imprimir"
-
-],
-
-causas:[
-
-    "A impressora pode estar desligada, desconectada ou sem comunicação com o computador, impedindo que os documentos sejam enviados corretamente.",
-
-    "A fila de impressão pode conter documentos travados ou corrompidos, bloqueando todas as impressões seguintes.",
-
-    "Drivers desatualizados, corrompidos ou incompatíveis podem impedir o funcionamento correto da impressora.",
-
-    "Problemas na conexão USB ou na rede também podem fazer o computador acreditar que a impressora está indisponível.",
-
-    "Em alguns casos a própria impressora apresenta mensagens de erro relacionadas a papel, tinta, toner ou tampa aberta."
-
-],
-
-solucoes:[
-
-    "Verifique se a impressora está ligada e sem mensagens de erro no painel.",
-
-    "Confira se o cabo USB ou a conexão Wi-Fi está funcionando corretamente.",
-
-    "Cancele todos os documentos presos na fila de impressão.",
-
-    "Reinicie a impressora e também o computador.",
-
-    "Defina a impressora correta como padrão do Windows.",
-
-    "Atualize ou reinstale o driver oficial do fabricante.",
-
-    "Teste uma impressão de página de teste diretamente pelo Windows.",
-
-    "Caso continue sem funcionar, remova e adicione novamente a impressora."
-
-],
-
-dificuldade:"⭐⭐☆☆☆",
-
-perguntas:[
-
-    "A impressora aparece como online no Windows?",
-
-    "Existe alguma mensagem de erro no visor?",
-
-    "Outros computadores conseguem imprimir?",
-
-    "A fila de impressão possui documentos presos?",
-
-    "O problema começou após alguma atualização?"
-
-]
-
-},
-
-{
-
-titulo:"Impressora não é reconhecida pelo computador",
-
-categoria:"impressoras",
-
-palavras:[
-
-    "não reconhece",
-    "usb",
-    "driver",
-    "impressora offline",
-    "não detecta",
-    "computador não encontra"
-
-],
-
-causas:[
-
-    "O cabo USB pode estar danificado ou mal conectado.",
-
-    "A porta USB utilizada pode apresentar defeito ou falta de alimentação.",
-
-    "O driver da impressora pode não estar instalado corretamente.",
-
-    "Atualizações do Windows podem causar incompatibilidade temporária com alguns modelos.",
-
-    "Em impressoras de rede, configurações incorretas de IP ou Wi-Fi impedem sua localização."
-
-],
-
-solucoes:[
-
-    "Teste outro cabo USB.",
-
-    "Conecte em outra porta USB.",
-
-    "Reinstale o driver oficial.",
-
-    "Reinicie o serviço de impressão do Windows.",
-
-    "Remova e adicione novamente a impressora.",
-
-    "Verifique se ela aparece no Gerenciador de Dispositivos.",
-
-    "Atualize o Windows e os drivers.",
-
-    "Em modelos de rede, confirme o endereço IP."
-
-],
-
-dificuldade:"⭐⭐⭐☆☆",
-
-perguntas:[
-
-    "A impressora aparece no Gerenciador de Dispositivos?",
-
-    "O problema ocorre em outro computador?",
-
-    "Está utilizando USB ou Wi-Fi?",
-
-    "Já tentou trocar o cabo?",
-
-    "O equipamento emite algum sinal de funcionamento?"
-
-]
-
-},
-
-{
-
-titulo:"Impressão com falhas, manchas ou linhas",
-
-categoria:"impressoras",
-
-palavras:[
-
-    "manchas",
-    "linhas",
-    "falha impressão",
-    "tinta falhando",
-    "qualidade ruim",
-    "impressão borrada"
-
-],
-
-causas:[
-
-    "Cartuchos ou toners podem estar próximos do fim da vida útil.",
-
-    "Cabeças de impressão entupidas são uma das principais causas de falhas em impressoras jato de tinta.",
-
-    "O papel utilizado pode não ser compatível com o equipamento.",
-
-    "Sujeira acumulada nos roletes ou componentes internos prejudica a qualidade da impressão.",
-
-    "Configurações incorretas de qualidade também podem gerar resultados ruins."
-
-],
-
-solucoes:[
-
-    "Execute a limpeza das cabeças de impressão.",
-
-    "Realize o alinhamento automático.",
-
-    "Substitua cartuchos ou toners com baixo nível.",
-
-    "Utilize papel recomendado pelo fabricante.",
-
-    "Limpe cuidadosamente os roletes internos.",
-
-    "Ajuste a qualidade de impressão para o tipo de documento.",
-
-    "Faça uma página de teste.",
-
-    "Caso permaneça, procure assistência técnica."
-
-],
-
-dificuldade:"⭐⭐⭐☆☆",
-
-perguntas:[
-
-    "As falhas aparecem sempre no mesmo local?",
-
-    "O cartucho é original ou compatível?",
-
-    "A impressora ficou muito tempo sem uso?",
-
-    "As manchas aparecem em todas as folhas?",
-
-    "O problema ocorre em cópias também?"
-
-]
-
-},
-
-{
-
-titulo:"Impressora atolando papel frequentemente",
-
-categoria:"impressoras",
-
-palavras:[
-
-    "atolando",
-    "papel preso",
-    "paper jam",
-    "erro papel",
-    "papel enroscando"
-
-],
-
-causas:[
-
-    "Folhas úmidas, amassadas ou armazenadas incorretamente aumentam muito o risco de atolamento.",
-
-    "Roletes desgastados deixam de puxar o papel corretamente.",
-
-    "Objetos estranhos podem estar bloqueando o caminho do papel.",
-
-    "Quantidade excessiva de folhas na bandeja dificulta a alimentação.",
-
-    "Peças internas desgastadas também podem causar esse comportamento."
-
-],
-
-solucoes:[
-
-    "Remova cuidadosamente todo o papel preso.",
-
-    "Nunca puxe a folha com força excessiva.",
-
-    "Utilize papel seco e de boa qualidade.",
-
-    "Não ultrapasse o limite de folhas recomendado.",
-
-    "Limpe os roletes.",
-
-    "Verifique se existem pedaços de papel dentro da impressora.",
-
-    "Reinicie o equipamento.",
-
-    "Caso continue atolando, substitua os roletes."
-
-],
-
-dificuldade:"⭐⭐⭐☆☆",
-
-perguntas:[
-
-    "O atolamento acontece sempre na mesma bandeja?",
-
-    "Qual tipo de papel está sendo utilizado?",
-
-    "Existe algum pedaço de papel preso?",
-
-    "Os roletes estão limpos?",
-
-    "O equipamento já apresentou esse problema antes?"
-
-]
-
-},
-
-{
-
-titulo:"Impressora não conecta ao Wi-Fi ou rede",
-
-categoria:"impressoras",
-
-palavras:[
-
-    "wifi",
-    "rede",
-    "sem conexão",
-    "offline",
-    "não conecta",
-    "ip",
-    "wireless"
-
-],
-
-causas:[
-
-    "A senha da rede Wi-Fi pode estar incorreta.",
-
-    "A impressora pode estar muito distante do roteador.",
-
-    "Mudanças no nome ou senha da rede impedem a reconexão automática.",
-
-    "Conflitos de endereço IP dificultam a comunicação.",
-
-    "Problemas no roteador ou na própria placa de rede da impressora também podem ocorrer."
-
-],
-
-solucoes:[
-
-    "Reinicie o roteador e a impressora.",
-
-    "Conecte novamente utilizando a senha correta.",
-
-    "Verifique se a impressora recebeu um endereço IP válido.",
-
-    "Teste a conexão aproximando a impressora do roteador.",
-
-    "Atualize o firmware da impressora.",
-
-    "Remova e adicione novamente a impressora no Windows.",
-
-    "Confirme se o computador está na mesma rede.",
-
-    "Caso necessário, restaure as configurações de rede da impressora."
-
-],
-
-dificuldade:"⭐⭐⭐☆☆",
-
-perguntas:[
-
-    "A impressora aparece conectada ao Wi-Fi?",
-
-    "Outros dispositivos conseguem acessar a rede?",
-
-    "A senha do Wi-Fi foi alterada recentemente?",
-
-    "A impressora possui endereço IP?",
-
-    "O problema começou após trocar o roteador?"
-
-]
-
-}
-
+    {
+        titulo: "Impressora não imprime",
+        categoria: "impressoras",
+        equipamento: "ambos",
+        palavras: [
+            "não imprime",
+            "nao imprime",
+            "impressora não imprime",
+            "impressora nao imprime",
+            "documento parado",
+            "fila de impressão",
+            "fila de impressao",
+            "impressão travada",
+            "impressao travada",
+            "não sai papel",
+            "nao sai papel",
+            "erro impressão",
+            "erro impressao",
+            "imprimir"
+        ],
+        causas: [
+            "Impressora desligada, em modo de erro ou sem comunicação estável com o computador.",
+            "Fila de impressão travada por trabalho corrompido ou spooler parado.",
+            "Driver desatualizado, corrompido ou porta/impressora padrão incorreta.",
+            "Falha no cabo USB, rede/IP ou alertas físicos (papel, tinta, toner, tampa aberta)."
+        ],
+        solucoes: [
+            "Confira energia, tampas fechadas e mensagens no painel da impressora.",
+            "Cancele trabalhos presos na fila e reinicie o serviço Spooler de Impressão (se necessário).",
+            "Confirme se o modelo correto está definido como padrão e teste uma Página de Teste.",
+            "Reinstale o driver oficial do fabricante ou remova e adicione a impressora novamente."
+        ],
+        dificuldade: "⭐⭐☆☆☆"
+    },
+    {
+        titulo: "Impressora não é reconhecida pelo computador",
+        categoria: "impressoras",
+        equipamento: "ambos",
+        palavras: [
+            "não reconhece",
+            "nao reconhece",
+            "usb",
+            "driver",
+            "impressora offline",
+            "não detecta",
+            "nao detecta",
+            "computador não encontra",
+            "computador nao encontra"
+        ],
+        causas: [
+            "Cabo USB com mau contato/rompido ou porta USB com falha de alimentação.",
+            "Driver ausente, mal instalado ou conflito após atualização do Windows.",
+            "Em rede, IP alterado/DHCP expirado ou isolamento entre clientes na Wi-Fi."
+        ],
+        solucoes: [
+            "Teste outro cabo USB e conecte direto em porta traseira/principal (evite hubs sem energia).",
+            "Verifique o equipamento no Gerenciador de Dispositivos e reinicie o spooler.",
+            "Em rede, valide o IP no painel da impressora e teste ping/porta antes de reinstalar.",
+            "Instale o pacote oficial do fabricante e reconecte o dispositivo."
+        ],
+        dificuldade: "⭐⭐⭐☆☆"
+    },
+    {
+        titulo: "Impressão com falhas, manchas ou linhas",
+        categoria: "impressoras",
+        equipamento: "ambos",
+        palavras: [
+            "manchas",
+            "linhas",
+            "falha impressão",
+            "falha impressao",
+            "tinta falhando",
+            "qualidade ruim",
+            "impressão borrada",
+            "impressao borrada",
+            "cabeça de impressão"
+        ],
+        causas: [
+            "Cabeça de impressão entupida ou ressecada (comum em jato de tinta parado).",
+            "Cartucho, tanque ou toner no fim, mal encaixado ou com vazamento interno.",
+            "Papel úmido/incompatível, sujidade nos roletes ou perfil de qualidade incorreto."
+        ],
+        solucoes: [
+            "Execute limpeza de cabeças e alinhamento pelo utilitário da impressora (evite ciclos excessivos seguidos).",
+            "Verifique níveis de tinta/toner, encaixe dos consumíveis e faça uma página de teste.",
+            "Troque o resma por papel seco adequado e limpe roletes/guias acessíveis.",
+            "Se houver borrões recorrentes em laser (unidade de imagem/fusor), encaminhe para manutenção."
+        ],
+        alertaSeguranca: "Em impressoras a laser, aguarde o esfriamento completo antes de tocar perto do fusor.",
+        dificuldade: "⭐⭐⭐☆☆"
+    },
+    {
+        titulo: "Impressora atolando papel frequentemente",
+        categoria: "impressoras",
+        equipamento: "ambos",
+        palavras: [
+            "atolando",
+            "papel preso",
+            "paper jam",
+            "erro papel",
+            "papel enroscando",
+            "roletes"
+        ],
+        causas: [
+            "Folhas úmidas, onduladas, gramatura fora do padrão ou bandeja acima do limite.",
+            "Roletes de tracionamento gastos, lisos ou empoeirados.",
+            "Resíduos de papel, etiquetas soltas ou sensores obstruídos no caminho interno."
+        ],
+        solucoes: [
+            "Desligue o equipamento, abra as tampas e retire o papel no sentido do fluxo, sem rasgar.",
+            "Ventile o papel, respeite o limite da bandeja e ajuste bem as guias laterais.",
+            "Limpe os roletes com pano levemente umedecido (ou álcool isopropílico se indicado) e deixe secar.",
+            "Se o atolamento persistir com papel novo, substitua os roletes/pickup roller."
+        ],
+        alertaSeguranca: "Desligue da tomada antes de remover papel preso ou limpar roletes internos.",
+        dificuldade: "⭐⭐⭐☆☆"
+    },
+    {
+        titulo: "Impressora não conecta ao Wi-Fi ou rede",
+        categoria: "impressoras",
+        equipamento: "ambos",
+        palavras: [
+            "wifi",
+            "wi-fi",
+            "rede",
+            "sem conexão",
+            "sem conexao",
+            "offline",
+            "não conecta",
+            "nao conecta",
+            "ip",
+            "wireless",
+            "2.4ghz"
+        ],
+        causas: [
+            "Senha incorreta, troca de SSID/senha ou banda incompatível (ex.: rede apenas 5 GHz em modelos 2,4 GHz).",
+            "Sinal fraco, distância excessiva do roteador ou conflito/mudança de IP.",
+            "Computador em rede/VLAN diferente ou firewall bloqueando descoberta."
+        ],
+        solucoes: [
+            "Reinicie roteador e impressora e confirme se ambos estão na mesma faixa de rede.",
+            "Reconecte pelo painel ou app oficial informando a senha atual (e 2,4 GHz se aplicável).",
+            "Imprima a página de configuração de rede para conferir IP e reserve/fixe o IP no roteador se cair sempre.",
+            "Se necessário, restaure apenas as configurações de rede da impressora e readicione no Windows."
+        ],
+        dificuldade: "⭐⭐⭐☆☆"
+    }
 ];
 
 // ======================================================

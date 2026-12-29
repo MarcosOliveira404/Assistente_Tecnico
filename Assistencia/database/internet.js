@@ -3,228 +3,148 @@
 // ======================================================
 
 const internet = [
-
-{
-
-titulo:"Sem conexão com a Internet",
-
-categoria:"internet",
-
-palavras:[
-
-    "sem internet",
-    "sem conexão",
-    "internet caiu",
-    "não conecta",
-    "sem acesso à internet",
-    "rede sem internet"
-
-],
-
-causas:[
-
-    "O modem ou roteador pode estar desligado, travado ou com falha temporária, interrompendo completamente o acesso à internet.",
-
-    "Cabos de rede mal conectados ou danificados podem impedir a comunicação entre o computador e o roteador.",
-
-    "O provedor de internet pode estar enfrentando instabilidades ou manutenção na região.",
-
-    "Problemas de configuração no computador, como endereço IP incorreto ou adaptador de rede desativado, também podem impedir a conexão."
-
-],
-
-solucoes:[
-
-    "Verifique se o modem e o roteador estão ligados e com os LEDs funcionando normalmente.",
-
-    "Reinicie os equipamentos aguardando cerca de um minuto antes de ligá-los novamente.",
-
-    "Confirme se os cabos estão corretamente conectados e sem sinais de dano.",
-
-    "Caso outros dispositivos também estejam sem internet, entre em contato com seu provedor para verificar possíveis falhas na rede."
-
-],
-
-dificuldade:"⭐⭐☆☆☆"
-
-},
-
-{
-
-titulo:"Wi-Fi conectado, mas sem Internet",
-
-categoria:"internet",
-
-palavras:[
-
-    "wifi sem internet",
-    "conectado sem internet",
-    "wifi conectado",
-    "rede limitada",
-    "internet indisponível"
-
-],
-
-causas:[
-
-    "O computador consegue se conectar ao roteador, porém o roteador pode não estar recebendo acesso à internet do provedor.",
-
-    "Problemas na configuração de IP ou DNS podem impedir o acesso aos sites, mesmo mantendo a conexão com a rede Wi-Fi.",
-
-    "Falhas temporárias no roteador podem causar perda de comunicação com a operadora.",
-
-    "Em alguns casos, restrições de segurança ou bloqueios configurados no roteador também podem impedir a navegação."
-
-],
-
-solucoes:[
-
-    "Verifique se outros aparelhos conectados ao mesmo Wi-Fi conseguem acessar a internet.",
-
-    "Reinicie o roteador e aguarde sua inicialização completa.",
-
-    "Desconecte e conecte novamente a rede sem fio no computador.",
-
-    "Caso apenas um equipamento apresente o problema, redefina as configurações de rede do Windows."
-
-],
-
-dificuldade:"⭐⭐⭐☆☆"
-
-},
-
-{
-
-titulo:"Internet muito lenta",
-
-categoria:"internet",
-
-palavras:[
-
-    "internet lenta",
-    "wifi lento",
-    "conexão lenta",
-    "download lento",
-    "navegação lenta"
-
-],
-
-causas:[
-
-    "Muitos dispositivos utilizando a mesma rede ao mesmo tempo podem dividir a velocidade disponível.",
-
-    "A distância entre o computador e o roteador pode reduzir significativamente a qualidade do sinal Wi-Fi.",
-
-    "Interferências causadas por paredes, eletrodomésticos ou outras redes sem fio podem diminuir o desempenho da conexão.",
-
-    "Também é possível que a velocidade fornecida pelo provedor esteja abaixo do contratado devido a instabilidades temporárias."
-
-],
-
-solucoes:[
-
-    "Realize um teste de velocidade para verificar a taxa real de download e upload.",
-
-    "Aproxime o computador do roteador ou utilize conexão via cabo de rede sempre que possível.",
-
-    "Desconecte dispositivos que não estejam sendo utilizados.",
-
-    "Caso a velocidade permaneça muito abaixo do contratado, entre em contato com o provedor de internet."
-
-],
-
-dificuldade:"⭐⭐☆☆☆"
-
-},
-
-{
-
-titulo:"Computador não reconhece cabo de rede",
-
-categoria:"internet",
-
-palavras:[
-
-    "cabo de rede",
-    "ethernet",
-    "rede cabeada",
-    "sem cabo",
-    "porta de rede"
-
-],
-
-causas:[
-
-    "O cabo de rede pode estar rompido internamente ou apresentar mau contato nos conectores.",
-
-    "A placa de rede pode estar desativada ou sem o driver correto instalado.",
-
-    "A porta de rede do computador ou do roteador pode apresentar defeito físico.",
-
-    "Configurações incorretas no sistema operacional também podem impedir o reconhecimento da conexão."
-
-],
-
-solucoes:[
-
-    "Teste outro cabo de rede para descartar defeitos físicos.",
-
-    "Verifique se a placa de rede aparece corretamente no Gerenciador de Dispositivos do Windows.",
-
-    "Atualize ou reinstale o driver da placa de rede.",
-
-    "Caso continue sem reconhecimento, será necessário testar a porta Ethernet e o adaptador de rede."
-
-],
-
-dificuldade:"⭐⭐⭐☆☆"
-
-},
-
-{
-
-titulo:"Erro de DNS ou páginas não carregam",
-
-categoria:"internet",
-
-palavras:[
-
-    "erro dns",
-    "dns",
-    "site não abre",
-    "página não carrega",
-    "servidor dns"
-
-],
-
-causas:[
-
-    "Os servidores DNS utilizados pelo computador podem estar temporariamente indisponíveis.",
-
-    "Configurações incorretas de rede podem impedir que os endereços dos sites sejam convertidos corretamente.",
-
-    "Alterações causadas por programas, antivírus ou até mesmo malware podem modificar as configurações de DNS.",
-
-    "Problemas no próprio provedor de internet também podem afetar a resolução de nomes de domínio."
-
-],
-
-solucoes:[
-
-    "Reinicie o modem, o roteador e o computador antes de realizar novas verificações.",
-
-    "Limpe o cache DNS utilizando os comandos apropriados do Windows.",
-
-    "Configure temporariamente servidores DNS públicos, como Google DNS ou Cloudflare DNS, para realizar testes.",
-
-    "Caso o problema permaneça, verifique com o provedor se existe alguma instabilidade na região."
-
-],
-
-dificuldade:"⭐⭐⭐☆☆"
-
-}
-
+    {
+        titulo: "Sem conexão com a Internet",
+        categoria: "internet",
+        equipamento: "ambos",
+        palavras: [
+            "sem internet",
+            "sem conexão",
+            "sem conexao",
+            "internet caiu",
+            "não conecta",
+            "nao conecta",
+            "sem acesso à internet",
+            "sem acesso a internet",
+            "rede sem internet",
+            "modem offline"
+        ],
+        causas: [
+            "Modem, ONT ou roteador desligado, travado ou com falha temporária de sincronismo.",
+            "Cabos de rede, fibra ou energia soltos, danificados ou com mau contato.",
+            "Indisponibilidade, manutenção ou bloqueio administrativo no provedor de internet.",
+            "Adaptador de rede desativado, modo avião ativo ou falha de DHCP no sistema."
+        ],
+        solucoes: [
+            "Confira LEDs de energia, WAN/PON e internet no modem/ONT e no roteador.",
+            "Faça o ciclo de energia (desligue da tomada por 60 segundos e religue) e inspecione os cabos.",
+            "Verifique se o adaptador de rede está ativo e se o modo avião está desligado no Windows.",
+            "Se nenhum aparelho navegar, abra chamado com o provedor informando o status dos LEDs."
+        ],
+        dificuldade: "⭐⭐☆☆☆"
+    },
+    {
+        titulo: "Wi-Fi conectado, mas sem Internet",
+        categoria: "internet",
+        equipamento: "ambos",
+        palavras: [
+            "wifi sem internet",
+            "wi-fi sem internet",
+            "conectado sem internet",
+            "wifi conectado",
+            "rede limitada",
+            "internet indisponível",
+            "internet indisponivel",
+            "sem rota"
+        ],
+        causas: [
+            "Associação Wi-Fi concluída ao roteador, porém sem saída WAN/autenticação PPPoE com a operadora.",
+            "Falha de resolução DNS, IP APIPA (169.254.x.x) ou gateway padrão incorreto.",
+            "Portal captivo pendente, proxy/VPN travada ou filtro/bloqueio no roteador."
+        ],
+        solucoes: [
+            "Teste outro dispositivo na mesma rede para separar falha do cliente e falha da operadora.",
+            "Desative VPN/proxy temporariamente, esqueça a rede e reconecte.",
+            "Reinicie o roteador e execute diagnóstico de rede ou redefinição da pilha TCP/IP no Windows.",
+            "Confirme se o roteador está recebendo IP válido na interface WAN."
+        ],
+        dificuldade: "⭐⭐⭐☆☆"
+    },
+    {
+        titulo: "Internet muito lenta",
+        categoria: "internet",
+        equipamento: "ambos",
+        palavras: [
+            "internet lenta",
+            "wifi lento",
+            "wi-fi lento",
+            "conexão lenta",
+            "conexao lenta",
+            "download lento",
+            "navegação lenta",
+            "navegacao lenta",
+            "ping alto",
+            "bufferbloat"
+        ],
+        causas: [
+            "Saturação da banda por downloads em segundo plano, atualizações, backups na nuvem ou múltiplos usuários.",
+            "Atenuação de sinal Wi-Fi por distância, paredes, interferência ou uso de 2,4 GHz congestionado.",
+            "Limitação de link no roteador, QoS mal configurado ou oscilação de rota no provedor."
+        ],
+        solucoes: [
+            "Faça teste de velocidade em cabo Ethernet (quando possível) para isolar o Wi-Fi.",
+            "Prefira a banda de 5 GHz/6 GHz em curtas distâncias ou aproxime o equipamento do roteador.",
+            "Pause sincronizações/atualizações em andamento e desconecte aparelhos ociosos.",
+            "Se a perda persistir no cabo, registre medições em horários distintos e contate o provedor."
+        ],
+        dificuldade: "⭐⭐☆☆☆"
+    },
+    {
+        titulo: "Computador não reconhece cabo de rede",
+        categoria: "internet",
+        equipamento: "ambos",
+        palavras: [
+            "cabo de rede",
+            "ethernet",
+            "rede cabeada",
+            "sem cabo",
+            "porta de rede",
+            "rj45",
+            "cabo desconectado",
+            "sem link"
+        ],
+        causas: [
+            "Cabo UTP com par rompido, conector RJ45 oxidado ou crimpagem defeituosa.",
+            "Driver LAN ausente, corrompido ou interface desativada no Windows/BIOS.",
+            "Porta Ethernet queimada por surto elétrico ou defeito físico no switch/roteador."
+        ],
+        solucoes: [
+            "Troque o cabo por outro sabidamente funcional e teste outra porta LAN no roteador/switch.",
+            "Observe se os LEDs de link/atividade acendem na porta RJ45.",
+            "Verifique o adaptador Ethernet no Gerenciador de Dispositivos e reinstale o driver oficial.",
+            "Se continuar sem sinal físico, teste com adaptador USB-Ethernet para isolar a placa."
+        ],
+        alertaSeguranca: "Em regiões com tempestades elétricas, evite manter cabos de rede conectados em equipamentos sem proteção adequada.",
+        dificuldade: "⭐⭐⭐☆☆"
+    },
+    {
+        titulo: "Erro de DNS ou páginas não carregam",
+        categoria: "internet",
+        equipamento: "ambos",
+        palavras: [
+            "erro dns",
+            "dns",
+            "site não abre",
+            "site nao abre",
+            "página não carrega",
+            "pagina nao carrega",
+            "servidor dns",
+            "dns_probe_finished",
+            "sem resolução"
+        ],
+        causas: [
+            "Servidores DNS do provedor ou recursivos lentos, instáveis ou bloqueando o domínio.",
+            "Cache DNS local corrompido ou configuração manual antiga/inválida no adaptador.",
+            "Interferência de VPN, DNS seguro (DoH), antivírus/firewall ou sequestro de configuração por malware."
+        ],
+        solucoes: [
+            "Reinicie o roteador e teste abrir o site em outro navegador ou rede móvel para confirmar o escopo.",
+            "Limpe o cache DNS no Windows (ipconfig /flushdns) e revalide o IP.",
+            "Teste temporariamente DNS públicos confiáveis (ex.: Cloudflare 1.1.1.1 ou Google 8.8.8.8) e compare.",
+            "Verifique extensões, proxy e varredura de segurança se o DNS voltar a ser alterado sozinho."
+        ],
+        dificuldade: "⭐⭐⭐☆☆"
+    }
 ];
 
 // ======================================================

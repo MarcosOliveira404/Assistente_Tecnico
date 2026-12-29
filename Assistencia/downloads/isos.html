@@ -1,0 +1,603 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ISOs | TechAssist</title>
+
+    <!-- CSS GLOBAL -->
+    <link rel="stylesheet" href="../style.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- HEADER -->
+    <!-- ========================= -->
+
+
+    <header class="site-header">
+
+    <a href="index.html" class="logo">
+        <img
+            src="../assets/logo.png"
+            alt="Ilha Tech"
+            class="logo-img"
+        >
+
+        <div class="logo-text">
+            <h1>Ilha Tech</h1>
+            <span>Tecnologia, informação e suporte</span>
+        </div>
+    </a>
+
+        <nav id="mainNav" class="main-nav">
+
+            <a href="../index.html" class="nav-link">
+                Home
+            </a>
+
+            <div class="nav-dropdown">
+
+                <button class="nav-link dropdown-toggle" type="button">
+                    <i class="fa-solid fa-globe"></i>
+                    Sites
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="dropdown-menu">
+
+                    <a href="#" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        Site recomendado 1
+                    </a>
+
+                    <a href="#" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-download"></i>
+                        Site recomendado 2
+                    </a>
+
+                    <a href="#" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                        Site recomendado 3
+                    </a>
+
+                </div>
+
+            </div>
+
+            <a href="../index.html#downloads" class="nav-link active">
+                Downloads
+            </a>
+
+            <a href="../diagnosticos/diagnostico.html" class="nav-link">
+                <i class="fa-solid fa-stethoscope"></i>
+                Diagnósticos
+            </a>
+
+        </nav>
+
+        <div class="header-actions">
+            <button id="darkMode" type="button" aria-label="Alternar tema">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <button
+                id="menuToggle"
+                class="menu-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-controls="mainNav"
+                aria-expanded="false"
+            >
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+    </header>
+
+    <div class="nav-backdrop" id="navBackdrop" hidden></div>
+
+
+    <!-- ========================= -->
+    <!-- APRESENTAÇÃO -->
+    <!-- ========================= -->
+
+    <section class="home-hero">
+
+        <div class="home-hero-content">
+
+            <span class="section-tag">
+                CENTRAL DE DOWNLOADS
+            </span>
+
+            <h2>
+                Imagens ISO
+                <span>Sistemas operacionais e recuperação.</span>
+            </h2>
+
+            <p>
+                Encontre imagens de instalação de sistemas operacionais
+                e ferramentas de recuperação. Utilize fontes oficiais
+                para obter arquivos íntegros e confiáveis.
+            </p>
+
+            <a href="#sistemas" class="primary-button">
+                Explorar ISOs
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <main>
+
+        <!-- ========================= -->
+        <!-- PESQUISA -->
+        <!-- ========================= -->
+
+        <section class="drivers-search">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-tag">PESQUISA</span>
+                    <h2>Localizar sistema</h2>
+                    <p>Pesquise pelo nome do sistema operacional.</p>
+                </div>
+
+            </div>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="isoSearch"
+                    placeholder="Ex: Windows 11, Ubuntu, Linux Mint..."
+                    aria-label="Pesquisar imagens ISO">
+
+                <button type="button" id="isoSearchButton">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Pesquisar
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- SISTEMAS OPERACIONAIS -->
+        <!-- ========================= -->
+
+        <section class="drivers-section" id="sistemas">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-tag">SISTEMAS OPERACIONAIS</span>
+                    <h2>Imagens de instalação</h2>
+                    <p>
+                        Acesse as páginas oficiais para baixar as imagens ISO.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="downloads-grid" id="isosGrid">
+
+                <!-- WINDOWS 11 -->
+
+                <a href="https://www.microsoft.com/pt-br/software-download/windows11"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card iso-item">
+
+                    <i class="fa-brands fa-windows"></i>
+
+                    <h3>Windows 11</h3>
+
+                    <p>
+                        Imagem ISO oficial para instalação,
+                        reinstalação e criação de mídia inicializável.
+                    </p>
+
+                    <span>
+                        Acessar Microsoft
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <!-- WINDOWS 10 -->
+
+                <a href="https://www.microsoft.com/pt-br/software-download/windows10"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card iso-item">
+
+                    <i class="fa-brands fa-windows"></i>
+
+                    <h3>Windows 10</h3>
+
+                    <p>
+                        Página oficial de ferramentas e mídia
+                        de instalação do Windows 10.
+                    </p>
+
+                    <span>
+                        Acessar Microsoft
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <!-- UBUNTU -->
+
+                <a href="https://ubuntu.com/download/desktop"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card iso-item">
+
+                    <i class="fa-brands fa-ubuntu"></i>
+
+                    <h3>Ubuntu</h3>
+
+                    <p>
+                        Distribuição Linux para computadores,
+                        notebooks e ambientes de desenvolvimento.
+                    </p>
+
+                    <span>
+                        Acessar downloads
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <!-- LINUX MINT -->
+
+                <a href="https://linuxmint.com/download.php"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card iso-item">
+
+                    <i class="fa-brands fa-linux"></i>
+
+                    <h3>Linux Mint</h3>
+
+                    <p>
+                        Distribuição Linux com diferentes ambientes
+                        gráficos e opções de instalação.
+                    </p>
+
+                    <span>
+                        Acessar downloads
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <!-- FEDORA -->
+
+                <a href="https://fedoraproject.org/workstation/download"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card iso-item">
+
+                    <i class="fa-brands fa-fedora"></i>
+
+                    <h3>Fedora Workstation</h3>
+
+                    <p>
+                        Sistema Linux voltado para desenvolvimento,
+                        produtividade e uso em desktops.
+                    </p>
+
+                    <span>
+                        Acessar downloads
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <!-- DEBIAN -->
+
+                <a href="https://www.debian.org/distrib/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card iso-item">
+
+                    <i class="fa-brands fa-linux"></i>
+
+                    <h3>Debian</h3>
+
+                    <p>
+                        Distribuição Linux utilizada em desktops,
+                        servidores e ambientes técnicos.
+                    </p>
+
+                    <span>
+                        Acessar downloads
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+            </div>
+
+            <p id="noIsosFound" hidden>
+                Nenhum sistema encontrado.
+            </p>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- FERRAMENTAS DE RECUPERAÇÃO -->
+        <!-- ========================= -->
+
+        <section class="drivers-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-tag">SUPORTE TÉCNICO</span>
+                    <h2>Ferramentas de recuperação</h2>
+                    <p>
+                        Imagens e ambientes inicializáveis para
+                        diagnóstico e manutenção.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="downloads-grid">
+
+                <!-- CLONEZILLA -->
+
+                <a href="https://clonezilla.org/downloads.php"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card">
+
+                    <i class="fa-solid fa-hard-drive"></i>
+
+                    <h3>Clonezilla</h3>
+
+                    <p>
+                        Ferramenta para clonagem de discos,
+                        criação de imagens e recuperação de sistemas.
+                    </p>
+
+                    <span>
+                        Acessar downloads
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <!-- GParted -->
+
+                <a href="https://gparted.org/download.php"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card">
+
+                    <i class="fa-solid fa-hard-drive"></i>
+
+                    <h3>GParted Live</h3>
+
+                    <p>
+                        Ambiente inicializável para gerenciamento,
+                        criação e redimensionamento de partições.
+                    </p>
+
+                    <span>
+                        Acessar downloads
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+<!-- ========================= -->
+        <!-- AVISO TÉCNICO -->
+        <!-- ========================= -->
+
+        <section class="diagnostics-section">
+
+            <div class="diagnostics-content">
+
+                <div>
+
+                    <span class="section-tag">
+                        ATENÇÃO
+                    </span>
+
+                    <h2>
+                        Cuidados antes de instalar uma ISO
+                    </h2>
+
+                    <p>
+                        Antes de iniciar uma instalação, faça backup
+                        dos arquivos importantes, confira a arquitetura
+                        do equipamento e verifique a integridade da ISO.
+
+                        A criação de um pendrive inicializável pode
+                        apagar todos os dados existentes nele.
+                    </p>
+
+                    <div class="diagnostics-actions">
+
+                        <a href="../diagnosticos/diagnostico.html"
+                           class="primary-button">
+
+                            Acessar diagnósticos
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                        <a class="whatsapp-cta-btn whatsapp-cta-btn--compact"
+                           href="https://wa.me/5512999999999?text=Ol%C3%A1%2C%20estou%20na%20p%C3%A1gina%20de%20ISOs%20da%20Ilha%20Tech%20e%20preciso%20de%20ajuda%20antes%20de%20instalar%20o%20sistema."
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Falar com um técnico da Ilha Tech no WhatsApp">
+
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                            <span>Chamar técnico no WhatsApp</span>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="diagnostics-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    
+
+
+    <!-- ========================= -->
+    <!-- FOOTER -->
+    <!-- ========================= -->
+
+   <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <div class="logo">
+                    <img
+                        src="../assets/logo.png"
+                        alt="Ilha Tech"
+                        class="logo-img"
+                    >
+
+                    <div class="logo-text">
+                        <h2>Ilha Tech</h2>
+                        <span>Tecnologia e suporte</span>
+                    </div>
+                </div>
+
+                <p>
+                    Conhecimento, ferramentas e recursos
+                    para suporte técnico.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Navegação</h3>
+
+                <a href="../index.html">Home</a>
+                <a href="../index.html#downloads">Downloads</a>
+                <a href="../diagnosticos/diagnostico.html">Diagnósticos</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Downloads</h3>
+
+                <a href="drivers.html">Drivers</a>
+                <a href="isos.html">ISOs</a>
+                <a href="programas.html">Programas</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 TechAssist. Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- ========================= -->
+    <!-- PESQUISA DE ISOS -->
+    <!-- ========================= -->
+
+    <script>
+
+        const isoSearch = document.getElementById("isoSearch");
+
+        const isoCards = document.querySelectorAll(".iso-item");
+
+        const noIsosFound = document.getElementById("noIsosFound");
+
+        const isoSearchButton = document.getElementById("isoSearchButton");
+
+
+        function searchIsos() {
+
+            const searchTerm = isoSearch.value
+                .toLowerCase()
+                .trim();
+
+            let visibleCards = 0;
+
+            isoCards.forEach(card => {
+
+                const content = card.textContent.toLowerCase();
+
+                const matches = content.includes(searchTerm);
+
+                card.style.display = matches ? "" : "none";
+
+                if (matches) {
+                    visibleCards++;
+                }
+
+            });
+
+            noIsosFound.hidden = visibleCards !== 0;
+
+        }
+
+
+        isoSearch.addEventListener("input", searchIsos);
+
+        isoSearchButton.addEventListener("click", searchIsos);
+
+    </script>
+
+        <script src="../script.js"></script>
+
+</body>
+</html>

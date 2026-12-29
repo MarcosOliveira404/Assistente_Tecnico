@@ -1,0 +1,1206 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Programas | TechAssist</title>
+
+    <!-- CSS GLOBAL -->
+    <link rel="stylesheet" href="../style.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- HEADER -->
+    <!-- ========================= -->
+
+  
+    <header class="site-header">
+
+
+    <a href="index.html" class="logo">
+        <img
+            src="../assets/logo.png"
+            alt="Ilha Tech"
+            class="logo-img"
+        >
+
+        <div class="logo-text">
+            <h1>Ilha Tech</h1>
+            <span>Tecnologia, informação e suporte</span>
+        </div>
+    </a>
+
+        <nav id="mainNav" class="main-nav">
+
+            <a href="../index.html" class="nav-link">
+                Home
+            </a>
+
+            <div class="nav-dropdown">
+
+                <button class="nav-link dropdown-toggle" type="button">
+                    <i class="fa-solid fa-globe"></i>
+                    Sites
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="dropdown-menu">
+
+                    <a href="#" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        Site recomendado 1
+                    </a>
+
+                    <a href="#" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-download"></i>
+                        Site recomendado 2
+                    </a>
+
+                    <a href="#" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                        Site recomendado 3
+                    </a>
+
+                </div>
+
+            </div>
+
+            <a href="../index.html#downloads" class="nav-link active">
+                Downloads
+            </a>
+
+            <a href="../diagnosticos/diagnostico.html" class="nav-link">
+                <i class="fa-solid fa-stethoscope"></i>
+                Diagnósticos
+            </a>
+
+        </nav>
+
+        <div class="header-actions">
+            <button id="darkMode" type="button" aria-label="Alternar tema">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <button
+                id="menuToggle"
+                class="menu-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-controls="mainNav"
+                aria-expanded="false"
+            >
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+    </header>
+
+    <div class="nav-backdrop" id="navBackdrop" hidden></div>
+
+
+
+
+
+    <!-- ========================= -->
+    <!-- APRESENTAÇÃO -->
+    <!-- ========================= -->
+
+    <section class="home-hero">
+
+        <div class="home-hero-content">
+
+            <span class="section-tag">
+                CENTRAL DE DOWNLOADS
+            </span>
+
+            <h2>
+                Programas
+                <span>Ferramentas para todas as necessidades.</span>
+            </h2>
+
+            <p>
+                Encontre softwares para programação, edição de vídeos,
+                tratamento de imagens, manutenção de computadores,
+                diagnóstico e produtividade.
+            </p>
+
+            <a href="#categorias" class="primary-button">
+
+                Explorar programas
+                <i class="fa-solid fa-arrow-down"></i>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <main>
+
+        <!-- ========================= -->
+        <!-- PESQUISA -->
+        <!-- ========================= -->
+
+        <section class="drivers-search">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-tag">PESQUISA</span>
+
+                    <h2>Localizar programa</h2>
+
+                    <p>
+                        Pesquise pelo nome ou pela finalidade do software.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="programSearch"
+                    placeholder="Ex: VS Code, Photoshop, OBS, CrystalDiskInfo..."
+                    aria-label="Pesquisar programas">
+
+                <button type="button" id="programSearchButton">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Pesquisar
+
+                </button>
+
+            </div>
+
+            <p id="noProgramsFound" hidden>
+                Nenhum programa encontrado.
+            </p>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- NAVEGAÇÃO DAS CATEGORIAS -->
+        <!-- ========================= -->
+
+        <section id="categorias">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-tag">ORGANIZAÇÃO</span>
+
+                    <h2>Categorias de programas</h2>
+
+                    <p>
+                        Escolha uma categoria para acessar as ferramentas.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="downloads-grid">
+
+                <a href="#programacao" class="download-card">
+
+                    <i class="fa-solid fa-code"></i>
+
+                    <h3>Programação</h3>
+
+                    <p>
+                        Editores de código, linguagens e desenvolvimento.
+                    </p>
+
+                    <span>
+                        Explorar categoria
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="#videos" class="download-card">
+
+                    <i class="fa-solid fa-video"></i>
+
+                    <h3>Vídeos</h3>
+
+                    <p>
+                        Edição, gravação de tela e reprodução de vídeos.
+                    </p>
+
+                    <span>
+                        Explorar categoria
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="#fotos" class="download-card">
+
+                    <i class="fa-solid fa-images"></i>
+
+                    <h3>Fotos e Design</h3>
+
+                    <p>
+                        Tratamento de imagens, ilustração e design gráfico.
+                    </p>
+
+                    <span>
+                        Explorar categoria
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="#reparos" class="download-card">
+
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                    <h3>Reparos e Manutenção</h3>
+
+                    <p>
+                        Diagnóstico, monitoramento e recuperação.
+                    </p>
+
+                    <span>
+                        Explorar categoria
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="#utilitarios" class="download-card">
+
+                    <i class="fa-solid fa-toolbox"></i>
+
+                    <h3>Utilitários</h3>
+
+                    <p>
+                        Ferramentas essenciais para o dia a dia técnico.
+                    </p>
+
+                    <span>
+                        Explorar categoria
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- PROGRAMAÇÃO -->
+        <!-- ========================= -->
+
+        <section class="drivers-section" id="programacao">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-tag">DESENVOLVIMENTO</span>
+
+                    <h2>
+                        <i class="fa-solid fa-code"></i>
+                        Programação
+                    </h2>
+
+                    <p>
+                        Ferramentas para desenvolvimento de software,
+                        aplicações e sites.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="downloads-grid">
+
+
+                <a href="https://code.visualstudio.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-code"></i>
+
+                    <h3>Visual Studio Code</h3>
+
+                    <p>
+                        Editor de código para HTML, CSS, JavaScript,
+                        Python e diversas outras linguagens.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://www.python.org/downloads/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-brands fa-python"></i>
+
+                    <h3>Python</h3>
+
+                    <p>
+                        Linguagem de programação utilizada em automação,
+                        inteligência artificial e desenvolvimento.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://nodejs.org/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-brands fa-node-js"></i>
+
+                    <h3>Node.js</h3>
+
+                    <p>
+                        Ambiente de execução JavaScript para aplicações,
+                        servidores e ferramentas de desenvolvimento.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://git-scm.com/downloads"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-brands fa-git-alt"></i>
+
+                    <h3>Git</h3>
+
+                    <p>
+                        Sistema de controle de versões para projetos
+                        e desenvolvimento colaborativo.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://www.docker.com/products/docker-desktop/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-brands fa-docker"></i>
+
+                    <h3>Docker Desktop</h3>
+
+                    <p>
+                        Plataforma para criação e execução de ambientes
+                        isolados utilizando contêineres.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://www.postman.com/downloads/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    <h3>Postman</h3>
+
+                    <p>
+                        Ferramenta para testar APIs, requisições HTTP
+                        e serviços web.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- VÍDEOS -->
+        <!-- ========================= -->
+
+        <section class="drivers-section" id="videos">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-tag">PRODUÇÃO DE VÍDEO</span>
+
+                    <h2>
+                        <i class="fa-solid fa-video"></i>
+                        Vídeos
+                    </h2>
+
+                    <p>
+                        Programas para edição, gravação e reprodução
+                        de conteúdo audiovisual.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="downloads-grid">
+
+
+                <a href="https://www.blackmagicdesign.com/products/davinciresolve"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-film"></i>
+
+                    <h3>DaVinci Resolve</h3>
+
+                    <p>
+                        Edição profissional de vídeos, correção de cores,
+                        efeitos visuais e áudio.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://obsproject.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-record-vinyl"></i>
+
+                    <h3>OBS Studio</h3>
+
+                    <p>
+                        Gravação de tela, captura de janelas,
+                        transmissão ao vivo e produção de vídeos.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://shotcut.org/download/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-scissors"></i>
+
+                    <h3>Shotcut</h3>
+
+                    <p>
+                        Editor de vídeos gratuito e de código aberto,
+                        com suporte a diversos formatos.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://www.videolan.org/vlc/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-circle-play"></i>
+
+                    <h3>VLC Media Player</h3>
+
+                    <p>
+                        Reprodutor multimídia compatível com
+                        diversos formatos de áudio e vídeo.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- FOTOS E DESIGN -->
+        <!-- ========================= -->
+
+        <section class="drivers-section" id="fotos">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-tag">EDIÇÃO E CRIAÇÃO</span>
+
+                    <h2>
+                        <i class="fa-solid fa-images"></i>
+                        Fotos e Design
+                    </h2>
+
+                    <p>
+                        Ferramentas para edição fotográfica,
+                        ilustração e criação gráfica.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="downloads-grid">
+
+
+                <a href="https://www.gimp.org/downloads/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-image"></i>
+
+                    <h3>GIMP</h3>
+
+                    <p>
+                        Editor de imagens para tratamento fotográfico,
+                        montagem e manipulação de imagens.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://www.photopea.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                    <h3>Photopea</h3>
+
+                    <p>
+                        Editor de imagens online compatível com PSD
+                        e outros formatos gráficos.
+                    </p>
+
+                    <span>
+                        Acessar ferramenta
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://krita.org/pt-br/download/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-palette"></i>
+
+                    <h3>Krita</h3>
+
+                    <p>
+                        Programa de pintura digital, ilustração
+                        e criação artística.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+ 
+
+                <a href="https://inkscape.org/release/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-bezier-curve"></i>
+
+                    <h3>Inkscape</h3>
+
+                    <p>
+                        Editor de gráficos vetoriais para logotipos,
+                        ilustrações e desenhos.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- REPAROS E MANUTENÇÃO -->
+        <!-- ========================= -->
+
+        <section class="drivers-section" id="reparos">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-tag">ASSISTÊNCIA TÉCNICA</span>
+
+                    <h2>
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                        Reparos e Manutenção
+                    </h2>
+
+                    <p>
+                        Ferramentas para identificar falhas,
+                        testar componentes e realizar manutenção.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="downloads-grid">
+
+
+                <a href="https://www.hwinfo.com/download/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-gauge-high"></i>
+
+                    <h3>HWiNFO</h3>
+
+                    <p>
+                        Monitoramento de hardware, temperaturas,
+                        sensores e informações dos componentes.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://crystalmark.info/en/software/crystaldiskinfo/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-hard-drive"></i>
+
+                    <h3>CrystalDiskInfo</h3>
+
+                    <p>
+                        Verificação da saúde de HDs e SSDs,
+                        temperatura e indicadores SMART.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://www.memtest86.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-memory"></i>
+
+                    <h3>MemTest86</h3>
+
+                    <p>
+                        Ferramenta inicializável para testar
+                        a memória RAM e identificar erros.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://www.malwarebytes.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-shield-virus"></i>
+
+                    <h3>Malwarebytes</h3>
+
+                    <p>
+                        Ferramenta de segurança para verificar
+                        ameaças e softwares maliciosos.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://www.bleachbit.org/download"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-broom"></i>
+
+                    <h3>BleachBit</h3>
+
+                    <p>
+                        Limpeza de arquivos temporários,
+                        cache e dados desnecessários.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://www.voidtools.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <h3>Everything</h3>
+
+                    <p>
+                        Pesquisa rápida de arquivos e pastas
+                        armazenados no Windows.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- UTILITÁRIOS -->
+        <!-- ========================= -->
+
+        <section class="drivers-section" id="utilitarios">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-tag">FERRAMENTAS ESSENCIAIS</span>
+
+                    <h2>
+                        <i class="fa-solid fa-toolbox"></i>
+                        Utilitários
+                    </h2>
+
+                    <p>
+                        Programas auxiliares para tarefas do dia a dia
+                        e procedimentos técnicos.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="downloads-grid">
+
+
+                <a href="https://www.7-zip.org/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-file-zipper"></i>
+
+                    <h3>7-Zip</h3>
+
+                    <p>
+                        Compactação e extração de arquivos
+                        em diversos formatos.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://rufus.ie/pt_BR/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-usb"></i>
+
+                    <h3>Rufus</h3>
+
+                    <p>
+                        Criação de pendrives inicializáveis
+                        para instalação de sistemas operacionais.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://www.ventoy.net/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-solid fa-compact-disc"></i>
+
+                    <h3>Ventoy</h3>
+
+                    <p>
+                        Criação de pendrive multiboot para iniciar
+                        diferentes imagens ISO.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <a href="https://www.microsoft.com/pt-br/powerToys"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="download-card program-item">
+
+                    <i class="fa-brands fa-microsoft"></i>
+
+                    <h3>Microsoft PowerToys</h3>
+
+                    <p>
+                        Conjunto de utilitários para personalização
+                        e produtividade no Windows.
+                    </p>
+
+                    <span>
+                        Site oficial
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+
+<!-- ========================= -->
+        <!-- AVISO -->
+        <!-- ========================= -->
+
+        <section class="diagnostics-section">
+
+            <div class="diagnostics-content">
+
+                <div>
+
+                    <span class="section-tag">
+                        SEGURANÇA
+                    </span>
+
+                    <h2>
+                        Baixe sempre de fontes confiáveis
+                    </h2>
+
+                    <p>
+                        Priorize os sites oficiais dos desenvolvedores.
+                        Evite versões modificadas, instaladores de
+                        procedência desconhecida e programas que
+                        prometem corrigir todos os problemas automaticamente.
+                    </p>
+
+                    <div class="diagnostics-actions">
+
+                        <a href="../diagnosticos/diagnostico.html"
+                           class="primary-button">
+
+                            Acessar diagnósticos
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                        <a class="whatsapp-cta-btn whatsapp-cta-btn--compact"
+                           href="https://wa.me/5512999999999?text=Ol%C3%A1%2C%20estou%20na%20p%C3%A1gina%20de%20programas%20da%20Ilha%20Tech%20e%20preciso%20de%20ajuda%20para%20baixar%20ou%20instalar%20um%20software%20com%20seguran%C3%A7a."
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Falar com um técnico da Ilha Tech no WhatsApp">
+
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                            <span>Chamar técnico no WhatsApp</span>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="diagnostics-icon">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    
+    <!-- ========================= -->
+    <!-- FOOTER -->
+    <!-- ========================= -->
+
+     <footer class="site-footer">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+
+                    <div class="logo">
+                        <img
+                            src="../assets/logo.png"
+                            alt="Ilha Tech"
+                            class="logo-img"
+                        >
+
+                        <div class="logo-text">
+                            <h2>Ilha Tech</h2>
+                            <span>Tecnologia e suporte</span>
+                        </div>
+                    </div>
+
+                    <p>
+                        Conhecimento, ferramentas e recursos
+                        para suporte técnico.
+                    </p>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Navegação</h3>
+
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#downloads">Downloads</a>
+                    <a href="../diagnosticos/diagnostico.html">Diagnósticos</a>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Downloads</h3>
+
+                    <a href="drivers.html">Drivers</a>
+                    <a href="isos.html">ISOs</a>
+                    <a href="programas.html">Programas</a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 TechAssist. Todos os direitos reservados.
+                </p>
+
+            </div>
+
+        </footer>
+
+
+
+
+
+
+
+        
+    <!-- ========================= -->
+    <!-- PESQUISA DE PROGRAMAS -->
+    <!-- ========================= -->
+
+    <script>
+
+        const programSearch = document.getElementById("programSearch");
+
+        const programCards = document.querySelectorAll(".program-item");
+
+        const noProgramsFound = document.getElementById("noProgramsFound");
+
+        const programSearchButton = document.getElementById("programSearchButton");
+
+
+        function searchPrograms() {
+
+            const searchTerm = programSearch.value
+                .toLowerCase()
+                .trim();
+
+            let visibleCards = 0;
+
+            programCards.forEach(card => {
+
+                const content = card.textContent.toLowerCase();
+
+                const matches = content.includes(searchTerm);
+
+                card.style.display = matches ? "" : "none";
+
+                if (matches) {
+                    visibleCards++;
+                }
+
+            });
+
+            noProgramsFound.hidden = visibleCards !== 0;
+
+        }
+
+
+        programSearch.addEventListener("input", searchPrograms);
+
+        programSearchButton.addEventListener("click", searchPrograms);
+
+    </script>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>
+
+
+
+    

@@ -3,227 +3,154 @@
 // ======================================================
 
 const hardware = [
-
-{
-
-titulo:"Computador não liga",
-
-categoria:"hardware",
-
-palavras:[
-
-    "não liga",
-    "pc não liga",
-    "computador morto",
-    "sem energia",
-    "não acende",
-    "não inicia"
-
-],
-
-causas:[
-
-    "A fonte de alimentação pode não estar fornecendo energia corretamente devido a desgaste, defeito interno ou oscilação elétrica. Quando isso acontece, o computador simplesmente não consegue iniciar.",
-
-    "O cabo de energia pode estar desconectado, mal encaixado ou até mesmo danificado, impedindo que a energia chegue ao equipamento.",
-
-    "O botão Power do gabinete pode apresentar falhas mecânicas ou elétricas, fazendo com que o comando para ligar o computador nunca seja enviado à placa-mãe.",
-
-    "A placa-mãe pode ter sofrido algum dano causado por curto-circuito, umidade, superaquecimento ou componentes eletrônicos defeituosos."
-
-],
-
-solucoes:[
-
-    "Verifique se a tomada está funcionando corretamente testando outro equipamento no mesmo local.",
-
-    "Confirme se o cabo de energia está firmemente conectado tanto na fonte quanto na tomada.",
-
-    "Observe se algum LED da placa-mãe ou da fonte acende ao conectar o computador à energia.",
-
-    "Caso o equipamento continue completamente sem resposta, recomenda-se realizar testes na fonte de alimentação e na placa-mãe utilizando equipamentos apropriados."
-
-],
-
-dificuldade:"⭐⭐⭐⭐☆"
-
-},
-
-{
-
-titulo:"Computador liga, mas não aparece imagem",
-
-categoria:"hardware",
-
-palavras:[
-
-    "sem vídeo",
-    "sem imagem",
-    "monitor sem sinal",
-    "liga mas não aparece imagem",
-    "não dá vídeo"
-
-],
-
-causas:[
-
-    "Os módulos de memória RAM podem estar mal encaixados ou com mau contato, impedindo que o computador conclua a inicialização.",
-
-    "O cabo HDMI, DisplayPort ou VGA pode estar desconectado ou apresentar defeito, impedindo a transmissão da imagem para o monitor.",
-
-    "A placa de vídeo pode estar com defeito ou mal encaixada no slot PCI Express.",
-
-    "O próprio monitor pode apresentar falhas ou estar configurado na entrada de vídeo incorreta."
-
-],
-
-solucoes:[
-
-    "Verifique se o monitor está ligado e configurado para a entrada de vídeo correta.",
-
-    "Reconecte os cabos de vídeo e teste outro cabo, se possível.",
-
-    "Retire cuidadosamente os módulos de memória RAM, limpe os contatos e reinstale-os.",
-
-    "Caso o problema continue, será necessário testar separadamente memória RAM, placa de vídeo e monitor para identificar o componente defeituoso."
-
-],
-
-dificuldade:"⭐⭐⭐☆☆"
-
-},
-
-{
-
-titulo:"Computador muito lento",
-
-categoria:"hardware",
-
-palavras:[
-
-    "computador lento",
-    "pc lento",
-    "travando",
-    "demora",
-    "baixo desempenho"
-
-],
-
-causas:[
-
-    "O computador pode possuir pouca memória RAM para a quantidade de programas utilizados atualmente, fazendo com que o sistema utilize o armazenamento como memória temporária, reduzindo bastante o desempenho.",
-
-    "O uso de um HD mecânico, especialmente modelos antigos, pode tornar a abertura de programas e a inicialização do Windows significativamente mais lentas.",
-
-    "O processador pode estar trabalhando constantemente próximo do limite devido ao excesso de tarefas executadas simultaneamente.",
-
-    "Componentes antigos ou incompatíveis também podem limitar o desempenho geral do computador."
-
-],
-
-solucoes:[
-
-    "Verifique o consumo de memória e processador através do Gerenciador de Tarefas do Windows.",
-
-    "Remova programas desnecessários da inicialização automática.",
-
-    "Caso o computador utilize HD mecânico, considere substituí-lo por um SSD, que proporciona um ganho expressivo de desempenho.",
-
-    "Se necessário, aumente a quantidade de memória RAM para melhorar a capacidade de executar múltiplos programas ao mesmo tempo."
-
-],
-
-dificuldade:"⭐⭐☆☆☆"
-
-},
-
-{
-
-titulo:"Computador desliga ou reinicia sozinho",
-
-categoria:"hardware",
-
-palavras:[
-
-    "desliga sozinho",
-    "reinicia",
-    "apaga",
-    "desligando",
-    "reiniciando"
-
-],
-
-causas:[
-
-    "O superaquecimento do processador pode fazer com que o computador desligue automaticamente como mecanismo de proteção contra danos permanentes.",
-
-    "Uma fonte de alimentação defeituosa ou insuficiente pode interromper o fornecimento de energia durante o funcionamento do equipamento.",
-
-    "Problemas na memória RAM podem causar falhas inesperadas durante o uso do sistema operacional.",
-
-    "Defeitos na placa-mãe ou em outros componentes eletrônicos também podem provocar desligamentos aleatórios."
-
-],
-
-solucoes:[
-
-    "Verifique se todos os coolers estão funcionando corretamente e se há acúmulo de poeira dentro do gabinete.",
-
-    "Monitore a temperatura do processador utilizando softwares especializados.",
-
-    "Teste outra fonte de alimentação compatível com o computador.",
-
-    "Caso o problema continue, será necessário realizar testes individuais nos principais componentes para localizar a origem da falha."
-
-],
-
-dificuldade:"⭐⭐⭐⭐☆"
-
-},
-
-{
-
-titulo:"HD ou SSD não é reconhecido",
-
-categoria:"hardware",
-
-palavras:[
-
-    "hd não aparece",
-    "ssd não aparece",
-    "disco não encontrado",
-    "armazenamento",
-    "hd sumiu"
-
-],
-
-causas:[
-
-    "O cabo de alimentação ou o cabo SATA pode estar desconectado ou apresentar defeito, impedindo a comunicação entre o armazenamento e a placa-mãe.",
-
-    "O HD ou SSD pode estar apresentando falhas físicas, dificultando ou impedindo completamente sua identificação pelo computador.",
-
-    "Configurações incorretas na BIOS ou UEFI podem impedir que o dispositivo seja reconhecido durante a inicialização.",
-
-    "Em alguns casos, o sistema operacional pode não reconhecer corretamente um disco recém-instalado por falta de inicialização ou particionamento."
-
-],
-
-solucoes:[
-
-    "Verifique se todos os cabos de energia e dados estão corretamente conectados.",
-
-    "Acesse a BIOS para confirmar se o armazenamento está sendo detectado.",
-
-    "Caso o disco apareça na BIOS, verifique seu status no Gerenciamento de Disco do Windows.",
-
-    "Se o dispositivo continuar sem ser reconhecido, recomenda-se realizar testes em outro computador para confirmar se existe defeito físico no HD ou SSD."
-
-],
-
-dificuldade:"⭐⭐⭐☆☆"
-
-}
+    {
+        titulo: "Computador não liga",
+        categoria: "hardware",
+        equipamento: "desktop",
+        palavras: [
+            "não liga",
+            "nao liga",
+            "pc não liga",
+            "computador morto",
+            "sem energia",
+            "não acende",
+            "não inicia",
+            "fonte queimada",
+            "botão power",
+            "sem tensão"
+        ],
+        causas: [
+            "Fonte de alimentação sem saída estável por desgaste, surto elétrico ou chave seletora/filtro com defeito.",
+            "Cabo de energia, filtro de linha ou tomada sem alimentação adequada.",
+            "Falha mecânica no botão Power do gabinete ou mau contato no conector F_PANEL da placa-mãe.",
+            "Curto-circuito, umidade, oxidação ou falha no circuito VRM da placa-mãe."
+        ],
+        solucoes: [
+            "Teste a tomada com outro aparelho e ligue o PC direto na parede (sem estabilizador ou régua duvidosa).",
+            "Reconecte o cabo de energia na fonte e confira a chave traseira (se houver).",
+            "Observe se LEDs de standby da placa-mãe acendem ou se os coolers ensaiam girar ao energizar.",
+            "Faça teste de bancada desconectando USBs, GPU e discos; se persistir, teste com outra fonte ou leve para aferição da placa-mãe."
+        ],
+        alertaSeguranca: "Nunca abra a fonte de alimentação — capacitores retêm alta tensão mesmo fora da tomada.",
+        dificuldade: "⭐⭐⭐⭐☆"
+    },
+    {
+        titulo: "Computador liga, mas não aparece imagem",
+        categoria: "hardware",
+        equipamento: "ambos",
+        palavras: [
+            "sem vídeo",
+            "sem video",
+            "sem imagem",
+            "monitor sem sinal",
+            "liga mas não aparece imagem",
+            "não dá vídeo",
+            "tela preta",
+            "bipando",
+            "memória ram"
+        ],
+        causas: [
+            "Módulos de memória RAM com oxidação, poeira ou encaixe incompleto.",
+            "Cabo HDMI, DisplayPort, VGA ou entrada selecionada incorreta no monitor.",
+            "Placa de vídeo dedicada mal encaixada no slot PCIe ou com defeito.",
+            "BIOS corrompida, conflito de perfil XMP/DOCP ou falha de solda/GPU em notebooks."
+        ],
+        solucoes: [
+            "Confirme se o monitor está na entrada correta e teste outro cabo de vídeo.",
+            "Desligue da tomada, remova os pentes de RAM, limpe os contatos com borracha macia ou limpa-contato e teste um por vez.",
+            "Em desktops com placa de vídeo offboard, teste o vídeo onboard (se o processador tiver gráfico integrado).",
+            "Faça o reset da BIOS (CMOS) removendo a pilha CR2032 por alguns minutos com o cabo desconectado."
+        ],
+        alertaSeguranca: "Desligue o cabo de energia antes de remover RAM, GPU ou pilha da placa-mãe.",
+        dificuldade: "⭐⭐⭐☆☆"
+    },
+    {
+        titulo: "Computador muito lento",
+        categoria: "hardware",
+        equipamento: "ambos",
+        palavras: [
+            "computador lento",
+            "pc lento",
+            "travando",
+            "demora",
+            "baixo desempenho",
+            "100 disco",
+            "hd 100",
+            "pouca ram",
+            "upgrade ssd"
+        ],
+        causas: [
+            "Capacidade de memória RAM insuficiente, forçando paginação excessiva em disco.",
+            "Uso de HD mecânico (HDD) antigo ou com setores lentos para o sistema operacional.",
+            "Thermal throttling (redução de clock por superaquecimento) ou excesso de processos em segundo plano.",
+            "Armazenamento quase cheio (menos de 10–15% livre) ou hardware defasado."
+        ],
+        solucoes: [
+            "Verifique CPU, RAM e disco no Gerenciador de Tarefas (Ctrl + Shift + Esc) e desative apps desnecessários na inicialização.",
+            "Libere espaço no disco do sistema e valide a saúde do armazenamento (SMART).",
+            "Migre o sistema de HDD para SSD (SATA ou NVMe) para ganho imediato de resposta.",
+            "Expanda a memória RAM respeitando dual-channel e o limite suportado pela placa-mãe."
+        ],
+        dificuldade: "⭐⭐☆☆☆"
+    },
+    {
+        titulo: "Computador desliga ou reinicia sozinho",
+        categoria: "hardware",
+        equipamento: "ambos",
+        palavras: [
+            "desliga sozinho",
+            "reinicia",
+            "apaga",
+            "desligando",
+            "reiniciando",
+            "superaquecimento",
+            "esquentando",
+            "pasta térmica",
+            "cooler"
+        ],
+        causas: [
+            "Superaquecimento de CPU ou GPU acionando desligamento de proteção térmica.",
+            "Fonte de alimentação com queda de linha sob carga ou defeito em picos de consumo.",
+            "Memória RAM instável ou com setores defeituosos.",
+            "Acúmulo de poeira no dissipador, pasta térmica ressecada ou falha em ventoinha/bomba."
+        ],
+        solucoes: [
+            "Limpe poeira de coolers, grades e dissipadores; em notebooks, evite uso sobre camas ou tecidos.",
+            "Monitore temperaturas em idle e em carga; troque a pasta térmica (e thermal pads, se necessário).",
+            "Teste a memória RAM e verifique se há telas azuis ou logs críticos no Visualizador de Eventos.",
+            "Teste com outra fonte compatível (em desktops) ou carregador/bateria (em notebooks)."
+        ],
+        alertaSeguranca: "Segure as pás das ventoinhas ao usar ar comprimido para não gerar tensão reversa no circuito.",
+        dificuldade: "⭐⭐⭐⭐☆"
+    },
+    {
+        titulo: "HD ou SSD não é reconhecido",
+        categoria: "hardware",
+        equipamento: "ambos",
+        palavras: [
+            "hd não aparece",
+            "ssd não aparece",
+            "disco não encontrado",
+            "armazenamento",
+            "hd sumiu",
+            "nvme não detectado",
+            "sata",
+            "gerenciamento de disco"
+        ],
+        causas: [
+            "Cabo SATA de dados/energia solto ou danificado, ou encaixe M.2/NVMe frouxo.",
+            "Configuração de BIOS/UEFI (modo de controladora, CSM/VMD ou porta desabilitada).",
+            "Disco novo sem inicialização, partição ou letra de unidade no Windows.",
+            "Falha eletrônica/física na PCB do SSD ou no atuador/cabeça do HDD."
+        ],
+        solucoes: [
+            "Reconecte cabos SATA ou reinstale o SSD M.2 e teste outra porta/slot na placa-mãe.",
+            "Confira na BIOS/UEFI se o dispositivo aparece antes de culpar o Windows.",
+            "Se aparecer na BIOS mas não no Explorador, verifique em Gerenciamento de Disco (inicializar/alocar).",
+            "Em caso de suspeita de falha física com dados importantes, evite gravações e teste em case externa ou bancada."
+        ],
+        dificuldade: "⭐⭐⭐☆☆"
+    }
 
 // ======================================================
 // FIM DATABASE HARDWARE

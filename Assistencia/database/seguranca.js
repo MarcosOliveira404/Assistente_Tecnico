@@ -3,228 +3,148 @@
 // ======================================================
 
 const seguranca = [
-
-{
-
-titulo:"Computador infectado por vírus",
-
-categoria:"seguranca",
-
-palavras:[
-
-    "vírus",
-    "infectado",
-    "malware",
-    "computador com vírus",
-    "ameaça",
-    "trojan"
-
-],
-
-causas:[
-
-    "O computador pode ter sido infectado após o download de programas de sites desconhecidos, abertura de anexos suspeitos enviados por e-mail ou acesso a páginas maliciosas. Muitos vírus trabalham silenciosamente, alterando o funcionamento do sistema sem que o usuário perceba.",
-
-    "Em alguns casos o antivírus está desativado, desatualizado ou simplesmente não consegue identificar ameaças mais recentes.",
-
-    "Dispositivos USB infectados também podem transmitir vírus automaticamente para o computador."
-
-],
-
-solucoes:[
-
-    "Atualize o antivírus instalado e execute uma verificação completa em todos os discos do computador.",
-
-    "Remova todos os arquivos identificados como ameaça e reinicie o sistema.",
-
-    "Caso a infecção continue, utilize uma ferramenta especializada em remoção de malware.",
-
-    "Altere senhas importantes, principalmente de e-mail, bancos e redes sociais, caso exista suspeita de roubo de informações.",
-
-    "Evite instalar programas de fontes desconhecidas e mantenha o Windows sempre atualizado."
-
-],
-
-dificuldade:"⭐⭐⭐☆☆"
-
-},
-
-{
-
-titulo:"Computador muito lento devido a malware",
-
-categoria:"seguranca",
-
-palavras:[
-
-    "computador lento",
-    "malware",
-    "travando",
-    "processador alto",
-    "uso de cpu"
-
-],
-
-causas:[
-
-    "Alguns programas maliciosos utilizam grande parte do processador, memória e disco para executar atividades escondidas, deixando o computador extremamente lento.",
-
-    "Mineradores de criptomoedas e spywares são exemplos de ameaças que continuam funcionando em segundo plano mesmo quando nenhum programa está aberto.",
-
-    "Inicializações automáticas criadas pelo malware também aumentam significativamente o tempo de carregamento do sistema."
-
-],
-
-solucoes:[
-
-    "Verifique no Gerenciador de Tarefas se existe algum processo consumindo recursos de forma anormal.",
-
-    "Execute uma verificação completa utilizando um antivírus atualizado.",
-
-    "Remova programas desconhecidos instalados recentemente.",
-
-    "Desative programas suspeitos que iniciam automaticamente junto com o Windows.",
-
-    "Caso o problema continue, considere realizar uma reinstalação limpa do sistema."
-
-],
-
-dificuldade:"⭐⭐⭐☆☆"
-
-},
-
-{
-
-titulo:"Possível ataque de ransomware",
-
-categoria:"seguranca",
-
-palavras:[
-
-    "arquivos criptografados",
-    "ransomware",
-    "resgate",
-    "arquivos bloqueados",
-    "arquivos sumiram"
-
-],
-
-causas:[
-
-    "Ransomwares criptografam documentos, fotos e outros arquivos pessoais, impedindo seu acesso e exigindo pagamento para liberar os dados.",
-
-    "Esse tipo de ataque normalmente ocorre após abrir anexos maliciosos, executar programas piratas ou acessar sites comprometidos.",
-
-    "Em muitos casos o usuário só percebe o problema quando todos os arquivos já foram bloqueados."
-
-],
-
-solucoes:[
-
-    "Desconecte imediatamente o computador da internet para impedir que a ameaça continue se espalhando.",
-
-    "Não realize o pagamento solicitado pelos criminosos, pois isso não garante a recuperação dos arquivos.",
-
-    "Verifique se existe backup recente dos dados.",
-
-    "Utilize ferramentas de remoção de ransomware e faça uma análise completa do sistema.",
-
-    "Caso não exista backup, procure assistência especializada antes de tentar qualquer recuperação."
-
-],
-
-dificuldade:"⭐⭐⭐⭐⭐"
-
-},
-
-{
-
-titulo:"Antivírus desativado ou desatualizado",
-
-categoria:"seguranca",
-
-palavras:[
-
-    "antivirus",
-    "proteção",
-    "windows defender",
-    "segurança",
-    "proteção desativada"
-
-],
-
-causas:[
-
-    "Sem proteção ativa, o computador fica muito mais vulnerável a vírus, ransomware, spyware e outras ameaças digitais.",
-
-    "Alguns malwares conseguem desativar o antivírus automaticamente para evitar sua própria detecção.",
-
-    "Também é comum o usuário desativar a proteção temporariamente e esquecer de reativá-la."
-
-],
-
-solucoes:[
-
-    "Verifique se o antivírus está funcionando corretamente e atualizado.",
-
-    "Ative novamente a proteção em tempo real.",
-
-    "Atualize a base de assinaturas para reconhecer as ameaças mais recentes.",
-
-    "Execute uma verificação completa após reativar a proteção.",
-
-    "Evite utilizar mais de um antivírus ao mesmo tempo, pois isso pode causar conflitos."
-
-],
-
-dificuldade:"⭐⭐☆☆☆"
-
-},
-
-{
-
-titulo:"Suspeita de roubo de contas ou senhas",
-
-categoria:"seguranca",
-
-palavras:[
-
-    "senha roubada",
-    "conta invadida",
-    "hackearam",
-    "phishing",
-    "roubo de dados"
-
-],
-
-causas:[
-
-    "Golpes de phishing utilizam páginas falsas extremamente parecidas com sites oficiais para enganar usuários e capturar senhas.",
-
-    "Também é possível que programas espiões (keyloggers) registrem tudo o que é digitado no teclado, incluindo informações bancárias e credenciais de acesso.",
-
-    "O uso da mesma senha em vários serviços aumenta significativamente o risco caso apenas uma delas seja descoberta."
-
-],
-
-solucoes:[
-
-    "Altere imediatamente todas as senhas importantes utilizando outro dispositivo considerado seguro.",
-
-    "Ative a autenticação em dois fatores (2FA) sempre que possível.",
-
-    "Verifique se existem logins desconhecidos nas contas utilizadas.",
-
-    "Execute uma verificação completa contra vírus e programas espiões.",
-
-    "Nunca informe senhas em páginas recebidas por mensagens ou e-mails sem verificar a autenticidade do endereço."
-
-],
-
-dificuldade:"⭐⭐⭐⭐☆"
-
-}
-
+    {
+        titulo: "Computador infectado por vírus",
+        categoria: "seguranca",
+        equipamento: "ambos",
+        palavras: [
+            "vírus",
+            "virus",
+            "infectado",
+            "malware",
+            "computador com vírus",
+            "computador com virus",
+            "ameaça",
+            "ameaca",
+            "trojan",
+            "adware",
+            "pop-up"
+        ],
+        causas: [
+            "Execução de instaladores de fontes não confiáveis, cracks/ativadores, anexos maliciosos ou links de phishing.",
+            "Proteção em tempo real desativada, desatualizada ou incapaz de bloquear ameaças recentes.",
+            "Propagação por unidades USB removíveis ou compartilhamentos de rede comprometidos."
+        ],
+        solucoes: [
+            "Atualize o antivírus e rode uma varredura completa (e offline, se disponível) nos discos.",
+            "Isole/remova os itens detectados, reinicie e confirme se não há tarefas agendadas ou atalhos residuais.",
+            "Se os sintomas persistirem, faça segunda opinião com scanner especializado e revalide a inicialização.",
+            "Troque senhas críticas em outro dispositivo limpo caso haja indício de roubo de sessão ou credenciais."
+        ],
+        alertaSeguranca: "Evite baixar 'removedores' de sites não oficiais; em infecções persistentes, faça backup seletivo apenas de documentos essenciais.",
+        dificuldade: "⭐⭐⭐☆☆"
+    },
+    {
+        titulo: "Computador muito lento devido a malware",
+        categoria: "seguranca",
+        equipamento: "ambos",
+        palavras: [
+            "computador lento",
+            "malware",
+            "travando",
+            "processador alto",
+            "uso de cpu",
+            "cpu 100",
+            "minerador",
+            "spyware",
+            "segundo plano"
+        ],
+        causas: [
+            "Processos ocultos (mineradores, trojans, spywares) consumindo CPU, GPU, RAM ou disco em segundo plano.",
+            "Persistência via Inicialização Automática, serviços falsos, tarefas agendadas ou extensões de navegador.",
+            "Conflito de múltiplos softwares de segurança rodando simultaneamente."
+        ],
+        solucoes: [
+            "Abra o Gerenciador de Tarefas (Ctrl + Shift + Esc) e identifique executáveis com assinatura ausente ou consumo fora do padrão.",
+            "Desative entradas suspeitas na aba Inicializar e revise extensões do navegador.",
+            "Execute verificação completa com antivírus atualizado e limpe arquivos temporários.",
+            "Se o comportamento retornar após reinicialização, avalie formatação limpa com mídia verificada."
+        ],
+        dificuldade: "⭐⭐⭐☆☆"
+    },
+    {
+        titulo: "Possível ataque de ransomware",
+        categoria: "seguranca",
+        equipamento: "ambos",
+        palavras: [
+            "arquivos criptografados",
+            "ransomware",
+            "resgate",
+            "arquivos bloqueados",
+            "arquivos sumiram",
+            "extensão alterada",
+            "nota de resgate"
+        ],
+        causas: [
+            "Criptografia maliciosa de arquivos locais e de rede após execução de anexo, script ou instalador comprometido.",
+            "Exposição de serviços remotos sem MFA, senhas fracas ou sistemas/aplicações sem correção.",
+            "Ausência de segmentação ou de cópias imutáveis/offline de backup."
+        ],
+        solucoes: [
+            "Desconecte imediatamente o cabo de rede, desligue o Wi-Fi e desconecte discos externos/compartilhamentos.",
+            "Não pague resgate nem altere/apague a nota antes de registrar evidências básicas (data, extensões afetadas).",
+            "Verifique backups offline ou em nuvem com histórico de versões anteriores ao incidente.",
+            "Encaminhe para equipe/assistência especializada para contenção, perícia e reinstalação segura."
+        ],
+        alertaSeguranca: "Não reconecte HDs externos ou pendrives de backup no equipamento infectado antes da contenção e análise.",
+        dificuldade: "⭐⭐⭐⭐⭐"
+    },
+    {
+        titulo: "Antivírus desativado ou desatualizado",
+        categoria: "seguranca",
+        equipamento: "ambos",
+        palavras: [
+            "antivirus",
+            "antivírus",
+            "proteção",
+            "protecao",
+            "windows defender",
+            "segurança",
+            "seguranca",
+            "proteção desativada",
+            "defender desligado"
+        ],
+        causas: [
+            "Desativação manual temporária que não foi revertida ou bloqueio causado por malware ativo.",
+            "Falha de rede, data/hora incorreta ou serviço de segurança interrompido impedindo download de assinaturas.",
+            "Conflito entre suíte de terceiros e o antivírus nativo do sistema."
+        ],
+        solucoes: [
+            "Confira a data e hora do sistema e reative a proteção em tempo real na Central de Segurança.",
+            "Force a atualização das definições e rode uma verificação rápida/completa.",
+            "Mantenha apenas uma solução principal de antivírus ativa para evitar travamentos e falsos conflitos.",
+            "Se a reativação for bloqueada repetidamente, investigue políticas de grupo ou infecção ativa."
+        ],
+        dificuldade: "⭐⭐☆☆☆"
+    },
+    {
+        titulo: "Suspeita de roubo de contas ou senhas",
+        categoria: "seguranca",
+        equipamento: "ambos",
+        palavras: [
+            "senha roubada",
+            "conta invadida",
+            "hackearam",
+            "phishing",
+            "roubo de dados",
+            "keylogger",
+            "vazamento",
+            "2fa"
+        ],
+        causas: [
+            "Captura de credenciais ou tokens de sessão por phishing, páginas falsas ou infostealers/keyloggers.",
+            "Reutilização da mesma senha em e-mail, bancos, redes sociais ou serviços vazados.",
+            "Ausência de autenticação multifator (2FA) ou sessões ativas não encerradas."
+        ],
+        solucoes: [
+            "Troque imediatamente as senhas das contas afetadas (começando pelo e-mail principal) usando outro dispositivo.",
+            "Ative 2FA por aplicativo autenticador ou chave física e encerre todas as sessões/dispositivos desconhecidos.",
+            "Revise regras de encaminhamento de e-mail e apps conectados à conta.",
+            "Faça varredura completa no computador e considere trocar senhas salvas no navegador após a limpeza."
+        ],
+        alertaSeguranca: "Nunca informe códigos 2FA ou senhas por links de mensagens, mesmo que pareçam vir do suporte ou de contatos.",
+        dificuldade: "⭐⭐⭐⭐☆"
+    }
 ];
 
 // ======================================================

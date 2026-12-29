@@ -3,227 +3,152 @@
 // ======================================================
 
 const bios = [
-
-{
-
-titulo:"Computador não inicia após alterar a BIOS",
-
-categoria:"bios",
-
-palavras:[
-
-    "bios",
-    "configuração bios",
-    "não inicia bios",
-    "erro bios",
-    "alterei bios"
-
-],
-
-causas:[
-
-    "A BIOS (ou UEFI) é responsável por iniciar todos os componentes do computador antes mesmo do Windows carregar. Alterações incorretas em suas configurações podem impedir completamente a inicialização do sistema.",
-
-    "Mudanças na ordem de boot, modo de inicialização (Legacy ou UEFI), configurações de armazenamento ou overclock podem impedir que o computador encontre o sistema operacional.",
-
-    "Também é possível que alguma configuração incompatível tenha sido ativada, fazendo com que determinados componentes deixem de funcionar corretamente.",
-
-    "Em alguns casos, uma configuração inadequada pode fazer o computador ligar, mas permanecer apenas com tela preta."
-
-],
-
-solucoes:[
-
-    "Acesse novamente a BIOS e restaure as configurações padrão (Load Optimized Defaults ou Load Setup Defaults).",
-
-    "Verifique se o HD ou SSD onde o Windows está instalado continua sendo reconhecido pela BIOS.",
-
-    "Confirme se o modo de inicialização (UEFI ou Legacy) corresponde ao utilizado durante a instalação do Windows.",
-
-    "Caso não seja possível acessar a BIOS normalmente, poderá ser necessário limpar as configurações através do Clear CMOS."
-
-],
-
-dificuldade:"⭐⭐⭐⭐☆"
-
-},
-
-{
-
-titulo:"HD ou SSD não aparece na BIOS",
-
-categoria:"bios",
-
-palavras:[
-
-    "hd bios",
-    "ssd bios",
-    "bios não reconhece",
-    "armazenamento",
-    "disco não aparece"
-
-],
-
-causas:[
-
-    "Quando o armazenamento não aparece na BIOS, significa que o computador não consegue estabelecer comunicação com o dispositivo antes mesmo do Windows iniciar.",
-
-    "Isso pode ocorrer devido a cabos SATA desconectados, defeitos no próprio HD ou SSD, portas SATA com problemas ou configurações incorretas da BIOS.",
-
-    "Também é possível que o armazenamento esteja completamente danificado, impossibilitando qualquer reconhecimento pelo sistema.",
-
-    "Em computadores mais recentes, configurações relacionadas ao modo SATA ou NVMe também podem influenciar o reconhecimento do dispositivo."
-
-],
-
-solucoes:[
-
-    "Verifique todos os cabos de alimentação e dados do HD ou SSD.",
-
-    "Teste outra porta SATA ou outro cabo, caso o equipamento utilize conexão SATA.",
-
-    "Acesse a BIOS para confirmar se o dispositivo aparece na lista de armazenamento.",
-
-    "Se o disco continuar sem ser reconhecido, recomenda-se testá-lo em outro computador para verificar se existe defeito físico."
-
-],
-
-dificuldade:"⭐⭐⭐☆☆"
-
-},
-
-{
-
-titulo:"Erro de Boot - Nenhum sistema operacional encontrado",
-
-categoria:"bios",
-
-palavras:[
-
-    "boot",
-    "no bootable device",
-    "sem sistema operacional",
-    "boot error",
-    "boot manager"
-
-],
-
-causas:[
-
-    "Esse erro indica que a BIOS concluiu sua inicialização, porém não conseguiu localizar um sistema operacional válido para carregar.",
-
-    "A ordem de boot pode estar incorreta, fazendo o computador tentar iniciar por um dispositivo vazio, como um pendrive ou HD secundário.",
-
-    "O carregador de inicialização do Windows pode estar corrompido após atualizações, falhas de energia ou problemas no armazenamento.",
-
-    "Também existe a possibilidade de o HD ou SSD contendo o Windows não estar sendo reconhecido corretamente."
-
-],
-
-solucoes:[
-
-    "Verifique na BIOS se o HD ou SSD aparece normalmente.",
-
-    "Configure o disco onde o Windows está instalado como primeira opção de boot.",
-
-    "Remova pendrives ou dispositivos externos antes de ligar o computador.",
-
-    "Caso necessário, utilize uma mídia de instalação do Windows para reparar o carregador de inicialização."
-
-],
-
-dificuldade:"⭐⭐⭐⭐☆"
-
-},
-
-{
-
-titulo:"Atualização da BIOS falhou",
-
-categoria:"bios",
-
-palavras:[
-
-    "atualizar bios",
-    "bios corrompida",
-    "bios update",
-    "falha bios",
-    "erro atualização bios"
-
-],
-
-causas:[
-
-    "A atualização da BIOS é um processo extremamente sensível. Uma interrupção de energia, arquivo incorreto ou desligamento durante a gravação pode corromper completamente o firmware da placa-mãe.",
-
-    "Utilizar uma versão destinada a outro modelo de placa-mãe também pode impedir o funcionamento do equipamento.",
-
-    "Em algumas situações, a atualização pode ser interrompida por falhas no pendrive ou por incompatibilidade da versão instalada.",
-
-    "Quando a BIOS é corrompida, o computador pode deixar de ligar ou apresentar apenas tela preta."
-
-],
-
-solucoes:[
-
-    "Confirme sempre se o arquivo utilizado corresponde exatamente ao modelo da placa-mãe.",
-
-    "Nunca interrompa o processo de atualização desligando o computador.",
-
-    "Caso a placa-mãe possua recurso de recuperação da BIOS (BIOS Flashback ou Dual BIOS), utilize-o conforme orientação do fabricante.",
-
-    "Se o equipamento permanecer sem inicializar, poderá ser necessário regravar o chip da BIOS utilizando equipamento especializado."
-
-],
-
-dificuldade:"⭐⭐⭐⭐⭐"
-
-},
-
-{
-
-titulo:"Data e hora do computador sempre desconfiguram",
-
-categoria:"bios",
-
-palavras:[
-
-    "data errada",
-    "hora errada",
-    "bateria bios",
-    "cmos",
-    "relógio computador"
-
-],
-
-causas:[
-
-    "A BIOS utiliza uma pequena bateria chamada CMOS para manter configurações importantes mesmo quando o computador está desligado.",
-
-    "Quando essa bateria perde carga, o relógio interno deixa de funcionar corretamente e diversas configurações podem ser perdidas a cada desligamento.",
-
-    "Além da data e hora incorretas, podem ocorrer mensagens solicitando configuração da BIOS sempre que o computador é ligado.",
-
-    "Embora seja um problema simples, ele pode afetar certificados digitais, atualizações do Windows e até impedir alguns programas de funcionarem corretamente."
-
-],
-
-solucoes:[
-
-    "Ajuste manualmente a data e a hora para confirmar se o problema volta a ocorrer após desligar o computador.",
-
-    "Substitua a bateria CMOS por outra do mesmo modelo (geralmente CR2032).",
-
-    "Após a troca, configure novamente a data, hora e demais opções da BIOS.",
-
-    "Se o problema persistir mesmo com bateria nova, poderá existir defeito no circuito responsável por manter as configurações."
-
-],
-
-dificuldade:"⭐⭐☆☆☆"
-
-}
-
+    {
+        titulo: "Computador não inicia após alterar a BIOS",
+        categoria: "bios",
+        equipamento: "ambos",
+        palavras: [
+            "bios",
+            "uefi",
+            "configuração bios",
+            "configuracao bios",
+            "não inicia bios",
+            "nao inicia bios",
+            "erro bios",
+            "alterei bios",
+            "clear cmos",
+            "xmp",
+            "overclock"
+        ],
+        causas: [
+            "Alterações incorretas em perfil de memória (XMP/EXPO/DOCP), tensões ou overclock impedindo o POST.",
+            "Mudança de modo de inicialização (UEFI/CSM/Legacy) ou ordem de boot incompatível com o sistema instalado.",
+            "Ativação de recursos como VMD/RAID ou parâmetros de segurança conflitantes com o disco.",
+            "Configuração inadequada deixando o equipamento ligado sem saída de vídeo."
+        ],
+        solucoes: [
+            "Entre na BIOS/UEFI e aplique Load Optimized Defaults / Load Setup Defaults, salvando em seguida.",
+            "Confirme se o modo de boot (UEFI ou Legacy/CSM) corresponde ao usado na instalação do Windows.",
+            "Verifique se o disco de boot aparece na lista de inicialização.",
+            "Se não der vídeo para acessar o setup, faça Clear CMOS (jumper ou remoção da bateria CR2032 com cabo fora da tomada)."
+        ],
+        alertaSeguranca: "Desconecte o cabo de energia antes de fazer Clear CMOS ou remover a pilha CR2032.",
+        dificuldade: "⭐⭐⭐⭐☆"
+    },
+    {
+        titulo: "HD ou SSD não aparece na BIOS",
+        categoria: "bios",
+        equipamento: "ambos",
+        palavras: [
+            "hd bios",
+            "ssd bios",
+            "nvme bios",
+            "bios não reconhece",
+            "bios nao reconhece",
+            "armazenamento",
+            "disco não aparece",
+            "disco nao aparece",
+            "sata"
+        ],
+        causas: [
+            "Cabos SATA de dados/energia frouxos ou defeituosos, ou módulo M.2/NVMe mal encaixado.",
+            "Porta SATA/slot M.2 desabilitado ou compartilhado com outras linhas na placa-mãe.",
+            "Configuração de controladora/VMD/RAID ocultando o disco em determinadas telas da BIOS.",
+            "Falha eletrônica ou física no SSD/HDD."
+        ],
+        solucoes: [
+            "Reconecte cabos SATA ou reinstale o SSD M.2 e teste outra porta/slot disponível.",
+            "Revise na BIOS/UEFI as opções de controladora de armazenamento (AHCI/SATA/VMD).",
+            "Observe se o disco aparece ao menos no menu de boot ou em outra máquina/case externa.",
+            "Em caso de suspeita de defeito físico com dados sensíveis, evite testes agressivos e priorize recuperação."
+        ],
+        dificuldade: "⭐⭐⭐☆☆"
+    },
+    {
+        titulo: "Erro de Boot - Nenhum sistema operacional encontrado",
+        categoria: "bios",
+        equipamento: "ambos",
+        palavras: [
+            "boot",
+            "no bootable device",
+            "no bootable media",
+            "sem sistema operacional",
+            "boot error",
+            "boot manager",
+            "sistema não encontrado",
+            "sistema nao encontrado"
+        ],
+        causas: [
+            "Ordem de boot priorizando pendrive, unidade vazia ou disco secundário sem sistema.",
+            "Partição EFI/MSR ou bootloader do Windows corrompido após falha de energia ou atualização.",
+            "Alternância entre UEFI e Legacy/CSM impedindo a leitura da tabela de partições (GPT/MBR).",
+            "Disco de sistema desconectado ou com falha intermitente."
+        ],
+        solucoes: [
+            "Remova pendrives, CDs/DVDs e discos externos antes de ligar.",
+            "Confirme na BIOS se o disco do Windows está detectado e definido como primeira opção de boot.",
+            "Ajuste o modo UEFI/Legacy conforme a instalação original do sistema.",
+            "Se o disco aparecer na BIOS mas não iniciar, use mídia do Windows para reparo de inicialização."
+        ],
+        dificuldade: "⭐⭐⭐⭐☆"
+    },
+    {
+        titulo: "Atualização da BIOS falhou",
+        categoria: "bios",
+        equipamento: "ambos",
+        palavras: [
+            "atualizar bios",
+            "bios corrompida",
+            "bios update",
+            "falha bios",
+            "erro atualização bios",
+            "erro atualizacao bios",
+            "flashback",
+            "dual bios"
+        ],
+        causas: [
+            "Queda de energia, desligamento ou remoção de pendrive durante a gravação do firmware.",
+            "Arquivo de BIOS incorreto ou incompatível com a revisão exata da placa-mãe.",
+            "Falha de leitura no pendrive/utilitário durante o processo de flash.",
+            "Chip SPI/BIOS corrompido, impedindo POST ou vídeo."
+        ],
+        solucoes: [
+            "Valide o modelo e a revisão exata da placa-mãe antes de qualquer tentativa de recuperação.",
+            "Se a placa tiver BIOS Flashback, Q-Flash Plus ou Dual BIOS, siga o procedimento oficial de recuperação.",
+            "Evite repetir flashes aleatórios sem confirmação do fabricante.",
+            "Se o equipamento continuar morto sem vídeo, o reparo exige regravação do chip em bancada."
+        ],
+        alertaSeguranca: "Nunca desligue o PC nem desconecte energia durante gravação de BIOS; em notebooks, mantenha carregador firme e bateria estável.",
+        dificuldade: "⭐⭐⭐⭐⭐"
+    },
+    {
+        titulo: "Data e hora do computador sempre desconfiguram",
+        categoria: "bios",
+        equipamento: "ambos",
+        palavras: [
+            "data errada",
+            "hora errada",
+            "bateria bios",
+            "bateria cmos",
+            "cmos",
+            "cr2032",
+            "relógio computador",
+            "relogio computador"
+        ],
+        causas: [
+            "Bateria CMOS (geralmente CR2032 em desktops) esgotada ou com mau contato.",
+            "Perda de configurações salvas no setup a cada desligamento da tomada.",
+            "Falha no circuito RTC/alimentação de standby da placa-mãe.",
+            "Fuso horário ou sincronização incorreta no sistema (quando o relógio da BIOS se mantém certo)."
+        ],
+        solucoes: [
+            "Confira se a data e a hora também estão erradas dentro da BIOS/UEFI, não apenas no Windows.",
+            "Substitua a bateria CMOS por uma nova do mesmo padrão (ex.: CR2032) e reconfigure o setup.",
+            "Ative a sincronização automática de horário no sistema após corrigir o fuso.",
+            "Se o problema persistir com pilha nova, investigue o circuito RTC da placa-mãe."
+        ],
+        dificuldade: "⭐⭐☆☆☆"
+    }
 ];
 
 // ======================================================
